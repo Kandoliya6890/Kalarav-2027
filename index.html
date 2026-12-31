@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://script.google.com">
   <link rel="preconnect" href="https://script.googleusercontent.com">
   <link rel="dns-prefetch" href="https://script.google.com">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Mukta+Vaani:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Mukta+Vaani:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
@@ -373,49 +373,556 @@
       *, *::before, *::after { animation:none !important; transition:none !important; }
     }
 
-    /* ===== Kalarav banner theme (entry pass styles are not changed) ===== */
-    :root{
-      --bg-input:#f7fbff; --border:rgba(47,42,133,.16);
-      --brand-maroon:#9b1c1f; --brand-navy:#2f2a85; --brand-blue:#1d6fb8;
-      --purple-primary:#a8188f; --purple-glow:#d63ab4; --indigo:#2f2a85;
-      --shadow:0 12px 30px -16px rgba(29,111,184,.35);
+    /* =========================================================================
+       AURA FESTIVAL OS — MODERN BENTO & SPATIAL GLASS REDESIGN
+       Themes: Glacier (light) | Obsidian (dark) | Sunset (warm vibrant)
+       ========================================================================= */
+    :root {
+      --bg-page: #f2f5fa;
+      --bg-elevated: rgba(255, 255, 255, 0.88);
+      --bg-card: rgba(255, 255, 255, 0.90);
+      --bg-card-solid: #ffffff;
+      --bg-soft: #eef2f8;
+      --bg-soft-accent: #f3f1ff;
+      --bg-input: #f8fafd;
+      --bg-header: rgba(255, 255, 255, 0.82);
+      --bg-table-head: #f4f6fb;
+      --bg-row-hover: rgba(79, 70, 229, 0.055);
+      --bg-row-highlight: rgba(79, 70, 229, 0.12);
+      --dot-color: rgba(79, 70, 229, 0.13);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(79, 70, 229, 0.28);
+      --border-light: rgba(15, 23, 42, 0.055);
+      --brand-maroon: #4f46e5;
+      --brand-maroon-soft: rgba(79, 70, 229, 0.10);
+      --brand-navy: #0f172a;
+      --brand-blue: #0891b2;
+      --brand-gold: #7c3aed;
+      --brand-gold-light: #a5b4fc;
+      --purple-primary: #6d28d9;
+      --purple-glow: #8b5cf6;
+      --indigo: #4f46e5;
+      --green: #0d9488;
+      --cyan: #0284c7;
+      --amber: #d97706;
+      --red: #e11d48;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-dim: #7b879c;
+      --accent-grad: linear-gradient(135deg, #4f46e5 0%, #6366f1 48%, #7c3aed 100%);
+      --accent-gold-grad: linear-gradient(90deg, #4f46e5 0%, #06b6d4 50%, #7c3aed 100%);
+      --title-grad: linear-gradient(100deg, #0f172a 0%, #4f46e5 65%, #0891b2 100%);
+      --spotlight: rgba(79, 70, 229, 0.11);
+      --orb-a: rgba(79, 70, 229, 0.18);
+      --orb-b: rgba(6, 182, 212, 0.16);
+      --orb-c: rgba(124, 58, 237, 0.13);
+      --fx-rgb: 79, 70, 229;
+      --shadow: 0 12px 32px -18px rgba(15, 23, 42, 0.14), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 22px 46px -18px rgba(79, 70, 229, 0.22), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --radius: 20px;
     }
-    body{ font-family:'Mukta Vaani','Plus Jakarta Sans',sans-serif; background:#eaf5fc; }
-    body::before{ display:none; }
-    body::after{ animation:none; background:linear-gradient(180deg,#cfe8f8 0%,#f4faff 45%,#ffffff 70%,#e3f1fb 100%); }
-    .digital-pass-card,.dashboard-qr-card{ font-family:'Plus Jakarta Sans',sans-serif; }
-    .dashboard-qr-card .qr-sponsor-tag{ color:#6d28d9; }
 
-    .campus-hero-banner{ border:3px solid #fff; }
-    .campus-hero-banner img{ aspect-ratio:1258/632; object-fit:cover; }
-    .campus-hero-ribbon{ background:#9b1c1f; border-top:4px solid #f4a11d; }
+    html[data-theme="obsidian"] {
+      --bg-page: #060912;
+      --bg-elevated: rgba(13, 18, 32, 0.88);
+      --bg-card: rgba(13, 19, 34, 0.82);
+      --bg-card-solid: #0f1629;
+      --bg-soft: rgba(148, 163, 184, 0.08);
+      --bg-soft-accent: rgba(99, 102, 241, 0.10);
+      --bg-input: rgba(6, 10, 20, 0.90);
+      --bg-header: rgba(11, 16, 30, 0.84);
+      --bg-table-head: rgba(148, 163, 184, 0.07);
+      --bg-row-hover: rgba(56, 189, 248, 0.08);
+      --bg-row-highlight: rgba(129, 140, 248, 0.18);
+      --dot-color: rgba(129, 140, 248, 0.16);
+      --border: rgba(148, 163, 184, 0.13);
+      --border-strong: rgba(56, 189, 248, 0.38);
+      --border-light: rgba(148, 163, 184, 0.07);
+      --brand-maroon: #38bdf8;
+      --brand-maroon-soft: rgba(56, 189, 248, 0.14);
+      --brand-navy: #f1f5f9;
+      --brand-blue: #38bdf8;
+      --brand-gold: #818cf8;
+      --brand-gold-light: #a5f3fc;
+      --purple-primary: #a78bfa;
+      --purple-glow: #c4b5fd;
+      --indigo: #818cf8;
+      --green: #34d399;
+      --cyan: #38bdf8;
+      --amber: #fbbf24;
+      --red: #fb7185;
+      --text-main: #eef2ff;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent-grad: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 55%, #10b981 100%);
+      --accent-gold-grad: linear-gradient(90deg, #38bdf8 0%, #818cf8 50%, #34d399 100%);
+      --title-grad: linear-gradient(100deg, #f8fafc 0%, #38bdf8 56%, #a78bfa 100%);
+      --spotlight: rgba(56, 189, 248, 0.16);
+      --orb-a: rgba(99, 102, 241, 0.22);
+      --orb-b: rgba(14, 165, 233, 0.20);
+      --orb-c: rgba(16, 185, 129, 0.14);
+      --fx-rgb: 56, 189, 248;
+      --shadow: 0 22px 54px -22px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      --shadow-hover: 0 28px 64px -20px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(56, 189, 248, 0.28);
+    }
 
-    .brand-logo{ border-radius:50% !important; background:#fff url('./adarsh-kalarav-banner.jpg') 4.49% 12.67% / 889% no-repeat; border:1px solid rgba(29,111,184,.3); }
-    .brand-logo svg{ display:none; }
+    html[data-theme="sunset"] {
+      --bg-page: #fff6f1;
+      --bg-elevated: rgba(255, 255, 255, 0.88);
+      --bg-card: rgba(255, 255, 255, 0.90);
+      --bg-card-solid: #ffffff;
+      --bg-soft: #feede4;
+      --bg-soft-accent: #fff0f3;
+      --bg-input: #fffaf7;
+      --bg-header: rgba(255, 250, 246, 0.84);
+      --bg-table-head: #fdf0e9;
+      --bg-row-hover: rgba(225, 29, 72, 0.055);
+      --bg-row-highlight: rgba(234, 88, 12, 0.14);
+      --dot-color: rgba(225, 29, 72, 0.12);
+      --border: rgba(154, 52, 18, 0.11);
+      --border-strong: rgba(225, 29, 72, 0.28);
+      --border-light: rgba(154, 52, 18, 0.065);
+      --brand-maroon: #e11d48;
+      --brand-maroon-soft: rgba(225, 29, 72, 0.10);
+      --brand-navy: #271225;
+      --brand-blue: #ea580c;
+      --brand-gold: #f59e0b;
+      --brand-gold-light: #fde68a;
+      --purple-primary: #9333ea;
+      --purple-glow: #c084fc;
+      --indigo: #e11d48;
+      --green: #059669;
+      --cyan: #0284c7;
+      --amber: #d97706;
+      --red: #be123c;
+      --text-main: #271225;
+      --text-muted: #6b4658;
+      --text-dim: #9a7083;
+      --accent-grad: linear-gradient(135deg, #e11d48 0%, #ea580c 55%, #f59e0b 100%);
+      --accent-gold-grad: linear-gradient(90deg, #e11d48 0%, #f59e0b 52%, #9333ea 100%);
+      --title-grad: linear-gradient(100deg, #271225 0%, #e11d48 56%, #ea580c 100%);
+      --spotlight: rgba(234, 88, 12, 0.14);
+      --orb-a: rgba(225, 29, 72, 0.18);
+      --orb-b: rgba(245, 158, 11, 0.20);
+      --orb-c: rgba(147, 51, 234, 0.14);
+      --fx-rgb: 225, 29, 72;
+      --shadow: 0 18px 44px -20px rgba(154, 52, 18, 0.16), 0 2px 8px -2px rgba(225, 29, 72, 0.05);
+      --shadow-hover: 0 26px 56px -18px rgba(225, 29, 72, 0.24), 0 8px 20px -10px rgba(234, 88, 12, 0.14);
+    }
 
-    .login-card,.modal{ border-top-color:#9b1c1f; }
-    .topbar{ background:rgba(255,255,255,.95); border-bottom:3px solid #9b1c1f; }
-    .sidebar-header{ background:#eaf5fc; border-top-color:#9b1c1f; }
-    .sidebar-footer{ background:#f4faff; }
-    .btn-primary,.auth-mode-btn.active,.student-tab-btn.active{ background:#2f2a85; }
-    .nav-item.active{ background:#9b1c1f; color:#fff; border-color:#9b1c1f; }
-    .nav-item.active:hover{ background:#85161a; color:#fff; }
-    .nav-item:hover,.student-tab-btn:hover{ background:#eaf5fc; }
-    .nav-item.active:hover{ background:#85161a; }
-    .student-tab-btn.active:hover{ background:#2f2a85; }
-    .auth-mode-tabs{ background:#eaf5fc; }
-    .sub-tab-btn.active{ background:#fbe9f7; color:#86116f; }
-    .card-title{ color:#9b1c1f; }
-    th{ background:#e3f1fb; }
-    .stat-value{ background:none; -webkit-text-fill-color:currentColor; color:#2f2a85; }
-    .notice-banner{ background:#eaf5fc; border-color:rgba(29,111,184,.3); }
-    .section-soft-box{ background:#fdf0fa; border-color:rgba(168,24,143,.22); }
-    .badge-purple{ background:#fbe9f7; color:#86116f; border-color:rgba(168,24,143,.28); }
-    #loadingOverlay{ background:rgba(234,245,252,.85); }
+    @keyframes auraFloatA { 0%,100% { transform:translate3d(0,0,0) scale(1); } 50% { transform:translate3d(5vw,3vh,0) scale(1.1); } }
+    @keyframes auraFloatB { 0%,100% { transform:translate3d(0,0,0) scale(1); } 50% { transform:translate3d(-5vw,4vh,0) scale(1.08); } }
+    @keyframes auraFloatC { 0%,100% { transform:translate3d(0,0,0) scale(1); } 50% { transform:translate3d(3vw,-5vh,0) scale(1.12); } }
+    @keyframes auraGridPan { from { background-position:0 0; } to { background-position:28px 28px; } }
+    @keyframes bentoIn { from { opacity:0; transform:translate3d(0,20px,0) scale(0.975); filter:blur(5px); } to { opacity:1; transform:translate3d(0,0,0) scale(1); filter:blur(0); } }
+    @keyframes rowGlide { from { opacity:0; transform:translate3d(-10px,0,0); } to { opacity:1; transform:translate3d(0,0,0); } }
+    @keyframes rowDeleteDissolve {
+      0% { opacity:1; transform:translate3d(0,0,0) scale(1); background:rgba(225,29,72,0.18); }
+      40% { opacity:0.85; transform:translate3d(12px,0,0) scale(0.985); background:rgba(225,29,72,0.28); }
+      100% { opacity:0; transform:translate3d(54px,0,0) scale(0.92); }
+    }
+    @keyframes sheenSweep { 0% { transform:translateX(-140%) skewX(-20deg); } 100% { transform:translateX(240%) skewX(-20deg); } }
+    @keyframes gradSlide { 0% { background-position:0% 50%; } 100% { background-position:200% 50%; } }
+    @keyframes livePing { 0%,100% { transform:scale(1); box-shadow:0 0 0 0 rgba(16,185,129,0.55); } 50% { transform:scale(1.15); box-shadow:0 0 0 7px rgba(16,185,129,0); } }
+    @keyframes scanLaser { 0% { top:7%; opacity:0.35; } 50% { top:90%; opacity:1; } 100% { top:7%; opacity:0.35; } }
+    @keyframes rippleExpand { from { transform:translate(-50%,-50%) scale(0); opacity:0.42; } to { transform:translate(-50%,-50%) scale(2.8); opacity:0; } }
+    @keyframes toastPopIn { from { opacity:0; transform:translate3d(42px,10px,0) scale(0.92); } to { opacity:1; transform:translate3d(0,0,0) scale(1); } }
+    @keyframes toastPopOut { from { opacity:1; transform:translate3d(0,0,0) scale(1); } to { opacity:0; transform:translate3d(48px,0,0) scale(0.92); } }
+    @keyframes toastBar { from { transform:scaleX(1); } to { transform:scaleX(0); } }
+    @keyframes modalBgIn { from { opacity:0; } to { opacity:1; } }
+    @keyframes modalBgOut { from { opacity:1; } to { opacity:0; } }
+    @keyframes modalZoomIn { from { opacity:0; transform:translate3d(0,24px,0) scale(0.93); filter:blur(4px); } to { opacity:1; transform:translate3d(0,0,0) scale(1); filter:blur(0); } }
+    @keyframes modalZoomOut { from { opacity:1; transform:translate3d(0,0,0) scale(1); } to { opacity:0; transform:translate3d(0,14px,0) scale(0.95); } }
+    @keyframes barFlow { 0% { background-position:-200% 0; } 100% { background-position:200% 0; } }
+    @keyframes spinRev { to { transform:rotate(-360deg); } }
+
+    html, body { transition: background-color 0.36s ease, color 0.3s ease; }
+    body {
+      font-family: 'Inter', 'Mukta Vaani', -apple-system, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .card-title, .stat-value, .dp-title { font-family: 'Space Grotesk', 'Mukta Vaani', sans-serif; }
+    code, pre, .dp-pass-code { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+    /* Architectural dot-grid backdrop */
+    body::before {
+      display: block !important;
+      background: radial-gradient(var(--dot-color) 1.2px, transparent 1.2px);
+      background-size: 28px 28px;
+      opacity: 0.9;
+      filter: none;
+      animation: auraGridPan 26s linear infinite;
+    }
+    body::after {
+      background:
+        radial-gradient(ellipse 60% 42% at 10% 4%, var(--orb-a), transparent 70%),
+        radial-gradient(ellipse 52% 40% at 92% 10%, var(--orb-b), transparent 68%),
+        radial-gradient(ellipse 60% 42% at 50% 98%, var(--orb-c), transparent 70%);
+      animation: none;
+    }
+
+    .ambient-bg { position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden; }
+    #fxCanvas { position:fixed; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; opacity:0.6; }
+    .ambient-orb { position:absolute; border-radius:50%; filter:blur(92px); opacity:0.62; will-change:transform; }
+    .ambient-orb.orb-1 { width:40vw; height:40vw; max-width:540px; max-height:540px; top:-12vw; left:-8vw; background:var(--orb-a); animation:auraFloatA 20s ease-in-out infinite; }
+    .ambient-orb.orb-2 { width:36vw; height:36vw; max-width:480px; max-height:480px; top:12vh; right:-8vw; background:var(--orb-b); animation:auraFloatB 24s ease-in-out infinite; }
+    .ambient-orb.orb-3 { width:36vw; height:36vw; max-width:480px; max-height:480px; bottom:-14vw; left:30vw; background:var(--orb-c); animation:auraFloatC 26s ease-in-out infinite; }
+
+    #scrollProgressBar {
+      position:fixed; top:0; left:0; height:3px; width:0%; z-index:200; pointer-events:none;
+      background:var(--accent-gold-grad); background-size:200% 100%;
+      animation:gradSlide 5s linear infinite; transition:width 0.08s linear;
+    }
+
+    /* Theme switcher pill */
+    .theme-switcher {
+      display:inline-flex; align-items:center; gap:2px; padding:3px;
+      border-radius:999px; background:var(--bg-soft); border:1px solid var(--border); flex-shrink:0;
+    }
+    .theme-dot-btn {
+      display:inline-flex; align-items:center; gap:5px; padding:4px 10px; border-radius:999px; border:0;
+      background:transparent; color:var(--text-muted); font-family:inherit; font-size:0.7rem; font-weight:700;
+      cursor:pointer; transition:all 0.24s var(--ease-out-expo); white-space:nowrap;
+    }
+    .theme-dot-btn:hover { color:var(--text-main); }
+    .theme-dot-btn.active { background:var(--bg-card-solid); color:var(--text-main); box-shadow:0 2px 10px -2px rgba(0,0,0,0.22); }
+    .theme-swatch { width:9px; height:9px; border-radius:50%; flex-shrink:0; border:1px solid rgba(128,128,128,0.3); }
+    .theme-swatch.glacier  { background:linear-gradient(135deg,#4f46e5,#06b6d4); }
+    .theme-swatch.obsidian { background:linear-gradient(135deg,#060912,#38bdf8); }
+    .theme-swatch.sunset   { background:linear-gradient(135deg,#e11d48,#f59e0b); }
+
+    /* Interactive cursor spotlight + 3D tilt */
+    .tilt-surface { position:relative; transform-style:preserve-3d; will-change:transform; }
+    .tilt-surface::before {
+      content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:2;
+      opacity:0; transition:opacity 0.28s ease;
+      background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%), var(--spotlight), transparent 62%);
+    }
+    .tilt-surface:hover::before { opacity:1; }
+
+    /* ---- Detached Floating Glass App Shell ---- */
+    .sidebar {
+      top: 14px; bottom: 14px; left: 14px; width: 258px;
+      border-radius: 24px;
+      background: var(--bg-elevated);
+      backdrop-filter: blur(26px) saturate(150%);
+      -webkit-backdrop-filter: blur(26px) saturate(150%);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-hover);
+      overflow: hidden;
+    }
+    .sidebar-header {
+      background: var(--bg-soft-accent);
+      border-top: 0; border-bottom: 1px solid var(--border);
+      padding: 18px 16px; position: relative;
+    }
+    .sidebar-header::before {
+      content:''; position:absolute; top:0; left:0; right:0; height:3px;
+      background:var(--accent-gold-grad); background-size:200% 100%; animation:gradSlide 6s linear infinite;
+    }
+    .sidebar-footer { background:var(--bg-soft); border-top:1px solid var(--border); }
+    .main-wrapper { margin-left: 286px; }
+    .topbar {
+      margin: 14px 20px 0;
+      top: 14px;
+      border-radius: 20px;
+      background: var(--bg-header);
+      backdrop-filter: blur(24px) saturate(150%);
+      -webkit-backdrop-filter: blur(24px) saturate(150%);
+      border: 1px solid var(--border);
+      padding: 12px 20px;
+      box-shadow: var(--shadow);
+    }
+    .content { padding: 20px 20px 48px; }
+    #studentPortalView .topbar {
+      max-width: 1160px; width: calc(100% - 28px); margin: 14px auto 0;
+    }
+
+    /* Navigation pills */
+    .nav-item {
+      border-radius: 13px; color: var(--text-muted); padding: 10px 13px;
+      position: relative; font-weight: 600;
+      transition: transform 0.22s var(--ease-out-expo), background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .nav-item:hover { background: var(--bg-soft); color: var(--text-main); transform: translateX(4px); }
+    .nav-item.active {
+      background: var(--accent-grad); color: #ffffff; border-color: transparent;
+      box-shadow: 0 10px 24px -10px var(--indigo);
+    }
+    .nav-item.active:hover { color: #ffffff; filter: brightness(1.06); transform: translateX(4px); }
+
+    /* Campus Hero Banner */
+    .campus-hero-banner {
+      border: 1px solid var(--border); background: var(--bg-card-solid);
+      border-radius: 22px; overflow: hidden; box-shadow: var(--shadow);
+      animation: bentoIn 0.6s var(--ease-out-expo) both;
+    }
+    .campus-hero-media { background:#fff; }
+    .campus-hero-banner img { aspect-ratio:1258/632; object-fit:cover; transition:transform 0.8s var(--ease-out-expo); }
+    .campus-hero-banner:hover img { transform:scale(1.018); }
+    .campus-hero-ribbon {
+      position:relative; overflow:hidden;
+      background:var(--accent-grad);
+      border-top:0; padding:11px 20px; color:#ffffff; font-weight:600;
+    }
+    .campus-hero-ribbon::after {
+      content:''; position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(105deg,transparent 26%,rgba(255,255,255,0.22) 50%,transparent 74%);
+      animation:sheenSweep 5.8s ease-in-out infinite;
+    }
+    .campus-hero-ribbon .sponsor-pill {
+      position:relative; z-index:1;
+      background:rgba(255,255,255,0.18); border:1px solid rgba(255,255,255,0.4); color:#fff;
+    }
+
+    /* Logo */
+    .brand-logo {
+      border-radius: 14px !important;
+      background:#fff url('./adarsh-kalarav-banner.jpg') 4.49% 12.67% / 889% no-repeat;
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 6px 18px -6px rgba(79,70,229,0.35);
+      transition: transform 0.35s var(--ease-pop);
+    }
+    .brand-logo:hover { transform: scale(1.08) rotate(-3deg); }
+    .brand-logo svg { display:none; }
+
+    /* Login Card */
+    .login-card {
+      position:relative; overflow:hidden;
+      background:var(--bg-elevated);
+      backdrop-filter:blur(28px) saturate(150%);
+      -webkit-backdrop-filter:blur(28px) saturate(150%);
+      border:1px solid var(--border);
+      border-radius:26px;
+      box-shadow:var(--shadow-hover);
+      animation:bentoIn 0.65s var(--ease-out-expo) both;
+    }
+    .login-card::before {
+      content:''; position:absolute; top:0; left:0; right:0; height:4px; z-index:3;
+      background:var(--accent-gold-grad); background-size:200% 100%; animation:gradSlide 5s linear infinite;
+    }
+
+    /* Bento Cards & Stats */
+    .card {
+      background:var(--bg-card);
+      backdrop-filter:blur(20px) saturate(140%);
+      -webkit-backdrop-filter:blur(20px) saturate(140%);
+      border:1px solid var(--border);
+      border-radius:22px;
+      box-shadow:var(--shadow);
+      transition:transform 0.28s var(--ease-out-expo), box-shadow 0.28s var(--ease-out-expo), border-color 0.25s ease;
+      animation:bentoIn 0.52s var(--ease-out-expo) both;
+    }
+    .card:hover { border-color:var(--border-strong); box-shadow:var(--shadow-hover); }
+    .card-title {
+      color:var(--brand-navy);
+      background:var(--title-grad); -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+      font-weight:700; letter-spacing:-0.02em;
+    }
+    .card-title .badge, .card-title span { -webkit-text-fill-color:initial; background-clip:border-box; -webkit-background-clip:border-box; }
+
+    .stats-grid { gap: 14px; }
+    .stat-card {
+      position:relative; overflow:hidden;
+      background:var(--bg-card-solid);
+      border:1px solid var(--border);
+      border-top:0;
+      border-radius:20px;
+      padding:18px 20px;
+      box-shadow:var(--shadow);
+      transition:transform 0.3s var(--ease-out-expo), box-shadow 0.3s var(--ease-out-expo), border-color 0.25s ease;
+      animation:bentoIn 0.55s var(--ease-out-expo) both;
+      animation-delay:calc(var(--stagger,0) * 48ms);
+    }
+    .stat-card::after {
+      content:''; position:absolute; top:0; left:0; width:4px; height:100%;
+      background:var(--accent-grad);
+    }
+    .stat-card:nth-child(4n+2)::after { background:linear-gradient(180deg,#06b6d4,#0891b2); }
+    .stat-card:nth-child(4n+3)::after { background:linear-gradient(180deg,#10b981,#0d9488); }
+    .stat-card:nth-child(4n+4)::after { background:linear-gradient(180deg,#f59e0b,#e11d48); }
+    .stat-card:hover { border-color:var(--border-strong); box-shadow:var(--shadow-hover); }
+    .stat-label { color:var(--text-muted); font-size:0.7rem; letter-spacing:0.06em; }
+    .stat-value {
+      font-variant-numeric:tabular-nums; font-size:2.1rem; font-weight:700; letter-spacing:-0.03em;
+      background:var(--title-grad); -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    }
+    .stat-sub { color:var(--text-dim); }
+
+    /* Digital Entry Pass (iconic dark card + foil sheen) */
+    .digital-pass-card, .dashboard-qr-card { font-family:'Inter','Space Grotesk',sans-serif; }
+    .dashboard-qr-card { background:var(--bg-card-solid); border-color:var(--border-strong); color:var(--text-main); }
+    .dashboard-qr-card .qr-sponsor-tag { color:var(--purple-primary); }
+    .dashboard-qr-placeholder { background:var(--bg-soft); border-color:var(--border-strong); color:var(--text-dim); }
+    .digital-pass-card { border:1px solid rgba(165,180,252,0.34); transition:transform 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo); }
+    .digital-pass-card::after {
+      content:''; position:absolute; inset:0; pointer-events:none; z-index:2;
+      background:linear-gradient(112deg,transparent 22%,rgba(255,255,255,0.16) 48%,rgba(56,189,248,0.14) 54%,transparent 72%);
+      transform:translateX(-140%) skewX(-20deg);
+    }
+    .digital-pass-card:hover::after { animation:sheenSweep 1.05s var(--ease-out-expo) forwards; }
+    .badge-pass-approved { animation:livePing 2.4s ease-in-out infinite; }
+
+    /* Inputs, Buttons & Tabs */
+    label { color:var(--text-muted); }
+    input, select { background:var(--bg-input); border:1px solid var(--border); color:var(--text-main); border-radius:12px; }
+    input::placeholder { color:var(--text-dim); opacity:0.85; }
+    input:focus, select:focus { border-color:var(--indigo); box-shadow:0 0 0 3px var(--spotlight); background:var(--bg-card-solid); }
+    input:disabled, select:disabled { background:var(--bg-soft); color:var(--text-dim); }
+
+    .btn {
+      position:relative; overflow:hidden; border-radius:12px;
+      transition:transform 0.2s var(--ease-pop), box-shadow 0.24s ease, filter 0.2s ease, background 0.22s ease, color 0.2s ease;
+    }
+    .btn:active:not(:disabled) { transform:scale(0.95); }
+    .btn-primary, .auth-mode-btn.active, .student-tab-btn.active {
+      background:var(--accent-grad); color:#fff; border-color:transparent;
+      box-shadow:0 10px 24px -10px var(--indigo);
+    }
+    .btn-primary:hover:not(:disabled), .student-tab-btn.active:hover { transform:translateY(-2px); filter:brightness(1.07); }
+    .btn-primary::after {
+      content:''; position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(105deg,transparent 26%,rgba(255,255,255,0.24) 50%,transparent 74%);
+      transform:translateX(-140%) skewX(-20deg);
+    }
+    .btn-primary:hover:not(:disabled)::after { animation:sheenSweep 0.72s var(--ease-out-expo) forwards; }
+    .btn-secondary { background:var(--bg-soft); color:var(--text-main); border-color:var(--border); }
+    .btn-secondary:hover:not(:disabled) { background:var(--bg-soft-accent); border-color:var(--border-strong); transform:translateY(-1px); }
+    .btn-success { background:rgba(16,185,129,0.14); color:var(--green); border-color:rgba(16,185,129,0.34); }
+    .btn-success:hover:not(:disabled) { background:#059669; color:#fff; transform:translateY(-1px); }
+    .btn-danger { background:rgba(225,29,72,0.12); color:var(--red); border-color:rgba(225,29,72,0.30); }
+    .btn-danger:hover:not(:disabled) { background:#e11d48; color:#fff; transform:translateY(-1px); box-shadow:0 8px 18px -8px rgba(225,29,72,0.65); }
+    .btn-warning { background:rgba(245,158,11,0.14); color:var(--amber); border-color:rgba(245,158,11,0.34); }
+    .btn-warning:hover:not(:disabled) { background:#d97706; color:#fff; transform:translateY(-1px); }
+    .btn-ripple { position:absolute; border-radius:50%; width:120px; height:120px; background:rgba(255,255,255,0.38); pointer-events:none; animation:rippleExpand 0.55s ease-out forwards; }
+
+    .auth-mode-tabs { background:var(--bg-soft); border-color:var(--border); border-radius:14px; }
+    .auth-mode-btn { color:var(--text-muted); border-radius:10px; }
+    .sub-tab-btn { background:var(--bg-soft); border-color:var(--border); color:var(--text-muted); border-radius:10px; }
+    .sub-tab-btn.active { background:var(--brand-maroon-soft); border-color:var(--brand-maroon); color:var(--brand-maroon); }
+    .student-tab-btn { background:var(--bg-card-solid); border-color:var(--border); color:var(--text-muted); border-radius:12px; }
+
+    /* Tables */
+    .table-wrap { background:var(--bg-card-solid); border-color:var(--border); border-radius:16px; }
+    th { background:var(--bg-table-head); color:var(--text-muted); border-bottom:1px solid var(--border); font-size:0.69rem; letter-spacing:0.06em; }
+    td { color:var(--text-main); border-top:1px solid var(--border-light); font-variant-numeric:tabular-nums; }
+    tbody tr { transition:background 0.16s ease; animation:rowGlide 0.34s var(--ease-out-expo) both; }
+    tbody tr:nth-child(1) { animation-delay:15ms; } tbody tr:nth-child(2) { animation-delay:35ms; } tbody tr:nth-child(3) { animation-delay:55ms; } tbody tr:nth-child(4) { animation-delay:75ms; } tbody tr:nth-child(n+5) { animation-delay:95ms; }
+    tbody tr:hover { background:var(--bg-row-hover); }
+    tbody tr.row-deleting { animation:rowDeleteDissolve 0.45s ease forwards !important; pointer-events:none; }
+
+    /* Progress Bars */
+    .chart-bar-head { color:var(--text-main); }
+    .chart-track { height:10px; background:var(--bg-soft); border-radius:999px; border:1px solid var(--border-light); }
+    .chart-fill { position:relative; overflow:hidden; transition:width 0.9s var(--ease-out-expo); border-radius:999px; }
+    .chart-fill::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,transparent,rgba(255,255,255,0.42),transparent); background-size:200% 100%; animation:barFlow 2.6s linear infinite; }
+
+    /* Badges & Status */
+    .badge-green  { background:rgba(16,185,129,0.14); color:var(--green); border-color:rgba(16,185,129,0.3); }
+    .badge-amber  { background:rgba(245,158,11,0.14); color:var(--amber); border-color:rgba(245,158,11,0.32); }
+    .badge-red    { background:rgba(225,29,72,0.13); color:var(--red); border-color:rgba(225,29,72,0.3); }
+    .badge-purple { background:var(--brand-maroon-soft); color:var(--brand-maroon); border-color:var(--border-strong); }
+    .badge-blue   { background:rgba(6,182,212,0.13); color:var(--cyan); border-color:rgba(6,182,212,0.3); }
+    .badge-gray   { background:var(--bg-soft); color:var(--text-muted); border-color:var(--border); }
+    #loginSheetStatus.badge-green::before { content:''; width:6px; height:6px; border-radius:50%; background:#10b981; display:inline-block; margin-right:2px; animation:livePing 2s ease-in-out infinite; }
+
+    /* Notices, Soft panels & Gate cards */
+    .notice-banner { background:var(--bg-soft-accent); border:1px solid var(--border); border-left:3.5px solid var(--indigo); color:var(--text-main); border-radius:14px; }
+    .section-soft-box, .theme-soft-panel { background:var(--bg-soft-accent); border:1px solid var(--border); border-radius:14px; }
+    .detail-kv-grid { background:var(--bg-soft); border-color:var(--border); border-radius:14px; }
+    .detail-kv-item span { color:var(--text-dim); } .detail-kv-item strong { color:var(--text-main); }
+    .gate-decision-bar { background:var(--bg-card-solid); border-color:var(--border); border-radius:14px; }
+    .gate-sub-card { background:var(--bg-card-solid); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:12px; }
+    .scan-doc-thumb, .doc-preview-img { background:var(--bg-soft); border-color:var(--border); }
+    .scan-green { background:rgba(16,185,129,0.10); border-color:#10b981; }
+    .scan-yellow { background:rgba(245,158,11,0.10); border-color:#f59e0b; }
+    .scan-red { background:rgba(225,29,72,0.10); border-color:#e11d48; }
+    .scan-blue { background:rgba(6,182,212,0.10); border-color:#0891b2; }
+    .qr-row-active { background:var(--bg-row-highlight) !important; }
+    .sponsor-approval-banner { background:var(--bg-card-solid); border-color:rgba(16,185,129,0.32); }
+    .sponsor-approval-banner.pending-state { background:var(--bg-soft-accent); border-color:var(--border-strong); }
+
+    /* QR Scanner Reticle + Laser Beam */
+    .qr-reader-shell { position:relative; border-radius:18px; overflow:hidden; border:1px solid var(--border-strong); box-shadow:var(--shadow); background:#060912; }
+    .qr-reader-shell #qr-reader { border:0; border-radius:0; }
+    .qr-corners { position:absolute; inset:14px; pointer-events:none; z-index:5; opacity:0.55; transition:opacity 0.25s ease; }
+    .qr-reader-shell.scanning .qr-corners { opacity:1; }
+    .qr-corners span { position:absolute; width:22px; height:22px; border:3px solid #38bdf8; }
+    .qr-corners span:nth-child(1) { top:0; left:0; border-right:0; border-bottom:0; border-radius:6px 0 0 0; }
+    .qr-corners span:nth-child(2) { top:0; right:0; border-left:0; border-bottom:0; border-radius:0 6px 0 0; }
+    .qr-corners span:nth-child(3) { bottom:0; left:0; border-right:0; border-top:0; border-radius:0 0 0 6px; }
+    .qr-corners span:nth-child(4) { bottom:0; right:0; border-left:0; border-top:0; border-radius:0 0 6px 0; }
+    .qr-scan-beam {
+      display:none; position:absolute; left:6%; right:6%; height:2.5px; z-index:6; pointer-events:none;
+      background:linear-gradient(90deg,transparent,#38bdf8,#ffffff,#818cf8,transparent);
+      box-shadow:0 0 16px 2px #38bdf8;
+    }
+    .qr-reader-shell.scanning .qr-scan-beam { display:block; animation:scanLaser 2.1s ease-in-out infinite; }
+
+    /* Modals */
+    .modal-backdrop { background:rgba(6,9,18,0.62); backdrop-filter:blur(12px) saturate(120%); -webkit-backdrop-filter:blur(12px) saturate(120%); animation:modalBgIn 0.22s ease both; }
+    .modal-backdrop.modal-closing { animation:modalBgOut 0.2s ease both; }
+    .modal { background:var(--bg-card-solid); border:1px solid var(--border); border-top:3px solid var(--indigo); border-radius:24px; box-shadow:0 36px 86px -22px rgba(0,0,0,0.58); animation:modalZoomIn 0.34s var(--ease-out-expo) both; }
+    .modal-backdrop.modal-closing .modal { animation:modalZoomOut 0.2s ease both; }
+    .modal-header { border-bottom-color:var(--border); color:var(--brand-navy); }
+
+    /* Toasts */
+    .toast { position:relative; overflow:hidden; padding:13px 16px 15px; border-radius:16px; background:var(--bg-card-solid); border:1px solid var(--border); color:var(--text-main); box-shadow:0 22px 46px -14px rgba(0,0,0,0.38); animation:toastPopIn 0.36s var(--ease-pop) both; }
+    .toast.toast-leaving { animation:toastPopOut 0.28s ease forwards; }
+    .toast-inner { display:flex; align-items:center; gap:10px; }
+    .toast-icon { width:24px; height:24px; border-radius:50%; flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; font-size:0.76rem; font-weight:800; color:#fff; }
+    .toast-success .toast-icon { background:#0d9488; } .toast-error .toast-icon { background:#e11d48; } .toast-warning .toast-icon { background:#d97706; }
+    .toast-msg { flex:1; line-height:1.35; }
+    .toast-progress { position:absolute; bottom:0; left:0; height:2.5px; width:100%; transform-origin:left center; animation:toastBar 4.2s linear forwards; }
+    .toast-success .toast-progress { background:#10b981; } .toast-error .toast-progress { background:#e11d48; } .toast-warning .toast-progress { background:#f59e0b; }
+
+    /* Loader */
+    #loadingOverlay { background:rgba(6,9,18,0.45); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); color:var(--text-main); }
+    #loadingText { background:var(--bg-card-solid); padding:7px 18px; border-radius:999px; border:1px solid var(--border); box-shadow:var(--shadow); font-weight:600; }
+    .spinner { position:relative; width:52px; height:52px; border:3px solid rgba(255,255,255,0.16); border-top-color:#38bdf8; border-right-color:#818cf8; animation:spin 0.85s linear infinite; }
+    .spinner::before { content:''; position:absolute; inset:7px; border-radius:50%; border:2.5px solid transparent; border-top-color:#fff; border-left-color:#34d399; animation:spinRev 1.25s linear infinite; }
+
+    .tab-section:not(.hidden), .stu-tab-section:not(.hidden) { animation:bentoIn 0.44s var(--ease-out-expo) both; }
+
+    /* Keep student portal visibility rules */
+    #stuPortalStatsGrid, #stuSponsorApprovalBanner { display:none; }
+    .stu-bottom-bar { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:18px; }
+    #stuDetailsToggle { display:none; }
+    #studentPortalView.has-qr #stuDetailsToggle { display:inline-flex; }
+    #studentPortalView.has-qr .campus-hero-banner { display:none; }
+    #studentPortalView.has-qr:not(.show-details) .student-nav-tabs,
+    #studentPortalView.has-qr:not(.show-details) .stu-tab-section { display:none; }
+
+    @media (max-width:860px) {
+      .sidebar { top:0; bottom:0; left:0; border-radius:0 22px 22px 0; }
+      .main-wrapper { margin-left:0; }
+      .topbar { margin:10px 10px 0; top:10px; border-radius:16px; }
+      .content { padding:14px 10px 42px; }
+    }
+    @media (max-width:640px) {
+      .theme-dot-btn span.t-label { display:none; }
+      .theme-dot-btn { padding:5px 7px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body::before, .ambient-orb, .campus-hero-ribbon::after, .login-card::before, .chart-fill::after, .qr-scan-beam, #scrollProgressBar, #loginSheetStatus.badge-green::before { animation:none !important; }
+      tbody tr, .card, .stat-card { animation:none !important; }
+      #fxCanvas { display:none !important; }
+    }
   </style>
 </head>
 <body>
-  <div id="loadingOverlay" class="hidden"><div class="spinner"></div><div id="loadingText" style="font-size:0.9rem;font-weight:600;">Syncing with Google Sheets...</div></div>
+  <div id="scrollProgressBar"></div>
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+  <div id="loadingOverlay" class="hidden"><div class="spinner"></div><div id="loadingText" style="font-size:0.9rem;font-weight:700;">Syncing with Google Sheets...</div></div>
   <div id="toastContainer"></div>
 
   <!-- LOGIN & STUDENT PORTAL AUTH VIEW -->
@@ -438,11 +945,18 @@
             <p style="font-size:0.79rem;color:var(--text-muted);font-weight:600;">Annual Function 2027 &bull; Sponsored by <span style="color:var(--purple-primary);font-weight:800;">Kalarav</span></p>
           </div>
         </div>
-        <span class="badge badge-green" id="loginSheetStatus">Google Sheets Sync</span>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <div class="theme-switcher" role="group" aria-label="Theme switcher">
+            <button type="button" class="theme-dot-btn active" data-set-theme="glacier" onclick="setAppTheme('glacier')"><span class="theme-swatch glacier"></span><span class="t-label">Glacier</span></button>
+            <button type="button" class="theme-dot-btn" data-set-theme="obsidian" onclick="setAppTheme('obsidian')"><span class="theme-swatch obsidian"></span><span class="t-label">Obsidian</span></button>
+            <button type="button" class="theme-dot-btn" data-set-theme="sunset" onclick="setAppTheme('sunset')"><span class="theme-swatch sunset"></span><span class="t-label">Sunset</span></button>
+          </div>
+          <span class="badge badge-green" id="loginSheetStatus">Google Sheet Connected</span>
+        </div>
       </div>
 
-      <div id="configWarningBox" class="notice-banner hidden" style="background:#fffbeb;border-color:#d97706;color:#92400e;">
-        <strong>Google Sheet Notice:</strong> Please configure <code>APPS_SCRIPT_URL</code> or update <code>Code.gs</code> in Google Apps Script.
+      <div id="configWarningBox" class="notice-banner hidden" style="background:rgba(245,158,11,0.12);border-color:rgba(245,158,11,0.4);color:var(--amber);">
+        <strong>Google Sheet Notice:</strong> Please configure your Google Apps Script Web App URL in Settings.
       </div>
 
       <div class="auth-mode-tabs">
@@ -551,6 +1065,11 @@
         </div>
       </div>
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <div class="theme-switcher" role="group" aria-label="Theme switcher">
+          <button type="button" class="theme-dot-btn active" data-set-theme="glacier" onclick="setAppTheme('glacier')"><span class="theme-swatch glacier"></span><span class="t-label">Glacier</span></button>
+          <button type="button" class="theme-dot-btn" data-set-theme="obsidian" onclick="setAppTheme('obsidian')"><span class="theme-swatch obsidian"></span><span class="t-label">Obsidian</span></button>
+          <button type="button" class="theme-dot-btn" data-set-theme="sunset" onclick="setAppTheme('sunset')"><span class="theme-swatch sunset"></span><span class="t-label">Sunset</span></button>
+        </div>
         <span class="badge badge-purple" id="stuPortalFamilyBadge">FAM-2027-XXX</span>
         <button class="btn btn-secondary btn-sm" onclick="refreshStudentPortal()">Sync</button>
         <button class="btn btn-danger btn-sm" onclick="studentLogout()">Logout</button>
@@ -573,14 +1092,17 @@
             <div class="card-title">My Entry QR Passes <span class="badge badge-purple" id="stuDashboardQrBadge">Sponsored by Kalarav</span></div>
             <div style="font-size:0.8rem;color:var(--text-muted);">Approved QR passes appear automatically below. Unapproved passes stay <strong>Pending</strong> until Admin or Teacher approves.</div>
           </div>
-          <button class="btn btn-primary btn-sm" onclick="studentDownloadAllPDF()">Download Family A4 PDF</button>
+          <button class="btn btn-primary btn-sm" id="stuTopPdfBtn" onclick="studentDownloadAllPDF()">Download Family A4 PDF</button>
         </div>
         <div id="stuDashboardQrGrid" class="dashboard-qr-grid"></div>
+        <div class="stu-bottom-bar">
+          <button class="btn btn-primary" id="stuBottomAddBtn" onclick="openStudentAddMemberModal()">+ Add Family Member</button>
+          <button class="btn btn-secondary" id="stuDetailsToggle" onclick="toggleStudentDetails()">Edit Details</button>
+        </div>
       </div>
       <div class="student-nav-tabs">
-        <button class="student-tab-btn active" data-stutab="profile" onclick="switchStudentTab('profile')">1. My Details (Edit)</button>
-        <button class="student-tab-btn" data-stutab="family" onclick="switchStudentTab('family')">2. Family Members (Max 4)</button>
-        <button class="student-tab-btn" data-stutab="qr" onclick="switchStudentTab('qr')">3. My QR Passes & Download PDF</button>
+        <button class="student-tab-btn active" data-stutab="profile" onclick="switchStudentTab('profile')">My Details</button>
+        <button class="student-tab-btn" data-stutab="family" onclick="switchStudentTab('family')">Family Members</button>
       </div>
 
       <section id="stuTab-profile" class="stu-tab-section">
@@ -688,6 +1210,12 @@
           <div style="min-width:0;"><h2 id="pageTitle" style="font-size:1.1rem;font-weight:800;color:var(--brand-navy);">Dashboard Overview</h2><div id="schoolBannerSub" style="font-size:0.75rem;color:var(--text-muted);">Adarsh Educational Campus &bull; Sponsored by Kalarav</div></div>
         </div>
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <div class="theme-switcher" role="group" aria-label="Theme switcher">
+            <button type="button" class="theme-dot-btn active" data-set-theme="glacier" onclick="setAppTheme('glacier')"><span class="theme-swatch glacier"></span><span class="t-label">Glacier</span></button>
+            <button type="button" class="theme-dot-btn" data-set-theme="obsidian" onclick="setAppTheme('obsidian')"><span class="theme-swatch obsidian"></span><span class="t-label">Obsidian</span></button>
+            <button type="button" class="theme-dot-btn" data-set-theme="sunset" onclick="setAppTheme('sunset')"><span class="theme-swatch sunset"></span><span class="t-label">Sunset</span></button>
+          </div>
+          <span class="badge badge-blue" id="appBackendBadge" style="cursor:pointer;" onclick="switchTab('settings')">Google Sheet</span>
           <button class="btn btn-secondary btn-sm" onclick="refreshCurrentTab()">Sync Now</button>
           <span class="badge badge-purple" id="scopeBadge">All Departments</span>
           <button class="btn btn-primary btn-sm" onclick="switchTab('scanner')">Open Gate Scanner</button>
@@ -749,7 +1277,7 @@
                 <div class="form-group hidden" id="stuAssignTeacherWrap"><label>Assign Class Teacher (Optional)</label><select id="stuTeacher"><option value="">-- Unassigned / Dept Default --</option></select></div>
               </div>
 
-              <div class="grid-3" style="padding:12px;background:#f5f3ff;border:1px solid rgba(147,51,234,0.22);border-radius:12px;margin-bottom:14px;">
+              <div class="grid-3 theme-soft-panel" style="padding:12px;margin-bottom:14px;">
                 <div class="form-group" style="margin-bottom:0;"><label>Student Login Email ID (Optional)</label><input type="email" id="stuEmail" placeholder="student@example.com (for portal login)" /></div>
                 <div class="form-group" style="margin-bottom:0;"><label>Create Student Login Password (Optional, min 6)</label><input type="password" id="stuPassword" minlength="6" placeholder="Leave blank if no login needed" /></div>
                 <div class="form-group" style="margin-bottom:0;"><label>Confirm Login Password</label><input type="password" id="stuPasswordConfirm" minlength="6" placeholder="Re-enter password" /></div>
@@ -757,12 +1285,12 @@
 
               <div class="grid-2" style="align-items:center;margin-top:6px;">
                 <div class="form-group"><label>Student Photo (Optional - Private Drive)</label><input type="file" id="stuPhoto" accept="image/*" /></div>
-                <div style="display:flex;flex-direction:column;gap:8px;padding:10px;background:#f8fbff;border:1px solid var(--border-light);border-radius:10px;">
+                <div class="theme-soft-panel" style="display:flex;flex-direction:column;gap:8px;padding:10px;">
                   <label style="display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--text-main);"><input type="checkbox" id="autoAddParents" checked style="width:auto;" /> Add Father & Mother (if entered above)</label>
                   <label style="display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--text-main);"><input type="checkbox" id="autoIssueQrReg" style="width:auto;" /> Approve & auto-generate unique signed QR passes (Admin/Teacher)</label>
                 </div>
               </div>
-              <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;"><button type="reset" class="btn btn-secondary">Clear</button><button type="submit" class="btn btn-primary">Register Student & Save to Google Sheet</button></div>
+              <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;"><button type="reset" class="btn btn-secondary">Clear</button><button type="submit" class="btn btn-primary">Register Student &amp; Save to Google Sheet</button></div>
             </form>
           </div>
         </section>
@@ -791,7 +1319,7 @@
         </section>
 
         <section id="tab-documents" class="tab-section hidden">
-          <div class="notice-banner"><strong>Private Google Drive Storage:</strong> Masked Aadhaar images are saved inside your private Google Drive folder - never exposed publicly and never inside QR codes.</div>
+          <div class="notice-banner"><strong>Private Google Drive Storage:</strong> Masked Aadhaar images are stored privately in your Google Drive folder — never exposed publicly and never inside QR codes.</div>
           <div class="card">
             <div class="card-header">
               <div class="card-title">Person Document Verification Queue</div>
@@ -836,7 +1364,7 @@
                   <button class="btn btn-warning btn-sm superadmin-only-btn" onclick="resetAllEntryConfirmations()">Reset All Entries</button>
                 </div>
               </div>
-              <div id="qr-reader"></div>
+              <div class="qr-reader-shell" id="qrReaderShell"><div class="qr-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div><div class="qr-scan-beam"></div><div id="qr-reader"></div></div>
               <div id="camStatusMsg" style="font-size:0.8rem;color:var(--text-muted);margin-top:8px;">Scan a QR or enter a Pass Code to inspect details & Masked Aadhaar before confirming or rejecting entry.</div>
               <hr style="border:0;border-top:1px solid var(--border-light);margin:16px 0;" />
               <form id="manualScanForm"><input type="text" id="manualQrInput" placeholder="Enter Pass Code (e.g. EVT27-A001) or paste QR payload" required /><button type="submit" class="btn btn-primary">Lookup Pass</button></form>
@@ -882,7 +1410,7 @@
                 <button type="submit" class="btn btn-primary">Save Settings</button>
               </form>
               <hr style="border:0;border-top:1px solid var(--border-light);margin:18px 0;" />
-              <div style="display:flex;gap:10px;flex-wrap:wrap;"><button class="btn btn-warning btn-sm" onclick="resetAllEntryConfirmations()">Reset All Gate Entry Confirmations</button><button class="btn btn-secondary btn-sm" onclick="exportDatabaseBackup()">Download Sheet JSON Snapshot</button></div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;"><button class="btn btn-warning btn-sm" onclick="resetAllEntryConfirmations()">Reset All Gate Entry Confirmations</button><button class="btn btn-secondary btn-sm" onclick="exportDatabaseBackup()">Download JSON Backup</button></div>
             </div>
             <div class="card">
               <div class="card-header"><div class="card-title">Staff & Class Teacher Accounts (Edit / Delete)</div><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="btn btn-success btn-sm" onclick="addDefaultSemTeachers()">+ Add Sem 2/4/6 Teachers (6)</button><button class="btn btn-primary btn-sm" onclick="openCreateAdminModal()">+ Add Teacher / Staff</button></div></div>
@@ -891,20 +1419,24 @@
           </div>
 
           <div class="card">
-            <div class="card-header"><div><div class="card-title">Google Sheet Connection (Switch School / College Sheet)</div><div style="font-size:0.8rem;color:var(--text-muted);">Switch the connected Google Apps Script Web App URL when moving from your test sheet to another sheet.</div></div></div>
-            <form id="switchSheetForm" style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Google Sheet Connection &amp; Backup</div>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Connected to your live Google Apps Script Web App URL. Switch URL anytime when moving to another school/college sheet.</div>
+              </div>
+              <span class="badge badge-green">Google Sheet Active</span>
+            </div>
+            <form id="switchSheetForm" style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px;">
               <div class="form-group" style="flex:1;min-width:260px;margin-bottom:0;"><label>Active Google Apps Script Web App URL (/exec)</label><input type="url" id="settingsSheetUrl" required placeholder="https://script.google.com/macros/s/.../exec" /></div>
               <button type="button" class="btn btn-secondary" onclick="testSheetUrlConnection()">Test Connection</button>
-              <button type="submit" class="btn btn-primary">Save & Switch Google Sheet</button>
+              <button type="submit" class="btn btn-primary">Save &amp; Switch Sheet</button>
             </form>
-          </div>
-          <div class="card">
-            <div class="card-header">
-              <div><div class="card-title">Google Apps Script Backend Code (Code.gs) - Super Admin Only</div><div style="font-size:0.8rem;color:var(--text-muted);">Open Google Sheet -> Extensions -> Apps Script -> Paste this code -> Run <strong>initialSetup</strong> -> Deploy as Web App (Execute as: Me, Access: Anyone).</div></div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="btn btn-secondary btn-sm" onclick="downloadAppsScriptFile()">Download Code.gs</button><button class="btn btn-primary btn-sm" onclick="copyAppsScriptCode()">Copy Code.gs</button></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-success btn-sm" onclick="exportDatabaseBackup()">Download Full Sheet JSON Backup</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="refreshCurrentTab()">Sync Sheet Now</button>
             </div>
-            <pre id="appsScriptViewer" class="code-box"></pre>
           </div>
+
         </section>
       </main>
     </div>
@@ -912,1018 +1444,13 @@
 
   <div id="modalBackdrop" class="modal-backdrop hidden" onclick="if(event.target===this) closeModal()"><div id="modalDialog" class="modal"></div></div>
 
-  <!-- Embedded Code.gs -->
-  <script type="text/plain" id="appsScriptTemplate">/**
- * SCHOOL EVENT PASS 2027 - GOOGLE SHEETS + DRIVE BACKEND (Code.gs)
- */
-const DRIVE_FOLDER_NAME = 'SchoolEventPass2027_PrivateDocs';
-const HASH_SALT = 'EVT27_SALT';
-const QR_HMAC_KEY = 'EVT27_QR_HMAC';
-const LOCAL_TZ = 'Asia/Kolkata';
-const MAX_STUDENT_FAMILY_MEMBERS = 4;
-
-const SHEETS_CONFIG = {
-  Settings: ['key', 'schoolName', 'eventDate', 'venue', 'strictDocCheck', 'allowGateApprove'],
-  Admins: ['adminId', 'fullName', 'email', 'passwordHash', 'role', 'department', 'isActive', 'createdAt', 'assignedStandard', 'assignedClass'],
-  Families: ['familyId', 'primaryStudentId', 'createdByAdminId', 'createdByName', 'createdAt'],
-  Students: ['studentId', 'familyId', 'createdByAdminId', 'createdByName', 'fullName', 'fatherName', 'motherName', 'dob', 'gender', 'standard', 'classDiv', 'department', 'rollNumber', 'schoolName', 'contact', 'email', 'createdAt', 'registrationSource', 'assignedTeacherId', 'assignedTeacherName'],
-  Student_Accounts: ['accountId', 'email', 'passwordHash', 'studentId', 'familyId', 'isActive', 'createdAt', 'lastLoginAt'],
-  Persons: ['personId', 'familyId', 'createdByAdminId', 'createdByName', 'fullName', 'relationship', 'gender', 'dob', 'phone', 'photoFileId', 'registrationStatus', 'createdAt'],
-  Documents: ['docId', 'personId', 'familyId', 'docType', 'frontFileId', 'backFileId', 'consentGiven', 'status', 'rejectionReason', 'verifiedBy', 'updatedAt'],
-  QR_Codes: ['qrId', 'personId', 'familyId', 'passCode', 'token', 'sig', 'payload', 'status', 'revokeReason', 'issuedAt', 'revokedAt'],
-  Entry_Logs: ['logId', 'personId', 'familyId', 'qrId', 'passCode', 'entryDate', 'entryTime', 'timestamp', 'scannerAdminId', 'scannerName'],
-  Audit_Logs: ['auditId', 'timestamp', 'actor', 'role', 'action', 'target', 'details']
-};
-
-let _ssRef = null;
-let _ssTz = null;
-let _reqCache = {};
-let _colMapCache = {};
-let _propsCache = null;
-
-function getSS() { if (!_ssRef) _ssRef = SpreadsheetApp.getActiveSpreadsheet(); return _ssRef; }
-function getTZ() { if (!_ssTz) _ssTz = getSS().getSpreadsheetTimeZone() || LOCAL_TZ; return _ssTz; }
-
-function ensureSheetHeaders(sh, name) {
-  const expected = SHEETS_CONFIG[name];
-  if (sh.getLastRow() === 0) {
-    sh.appendRow(expected);
-    sh.setFrozenRows(1);
-    _colMapCache[name] = expected;
-    return expected;
-  }
-  const curCols = Math.max(1, sh.getLastColumn());
-  const curHeaders = sh.getRange(1, 1, 1, curCols).getValues()[0].map(h => String(h || '').trim());
-  const missing = expected.filter(col => curHeaders.indexOf(col) === -1);
-  if (missing.length > 0) {
-    let nextCol = curHeaders.length;
-    missing.forEach(col => {
-      const emptyIdx = curHeaders.indexOf('');
-      if (emptyIdx !== -1) {
-        sh.getRange(1, emptyIdx + 1).setValue(col);
-        curHeaders[emptyIdx] = col;
-      } else {
-        nextCol++;
-        sh.getRange(1, nextCol).setValue(col);
-        curHeaders.push(col);
-      }
-    });
-  }
-  _colMapCache[name] = curHeaders;
-  return curHeaders;
-}
-
-function getHeaderLayout(sh, name) {
-  if (_colMapCache[name]) return _colMapCache[name];
-  return ensureSheetHeaders(sh, name);
-}
-
-const DEFAULT_TEACHERS = [
-  { fullName: 'Krupaliben', email: 'krupali.sem6a@adarsh2027.edu', department: 'BCA', assignedStandard: 'Sem 6', assignedClass: 'A' },
-  { fullName: 'Avniben', email: 'avni.sem6b@adarsh2027.edu', department: 'BCA', assignedStandard: 'Sem 6', assignedClass: 'B' },
-  { fullName: 'Dishadben', email: 'dishad.sem6c@adarsh2027.edu', department: 'BCA', assignedStandard: 'Sem 6', assignedClass: 'C' },
-  { fullName: 'Krishanaben', email: 'krishana.sem4a@adarsh2027.edu', department: 'BCA', assignedStandard: 'Sem 4', assignedClass: 'A' },
-  { fullName: 'Ridhiben', email: 'ridhi.sem4b@adarsh2027.edu', department: 'BCA', assignedStandard: 'Sem 4', assignedClass: 'B' },
-  { fullName: 'Rajanbhai', email: 'rajan.sem2a@adarsh2027.edu', department: 'BCA', assignedStandard: 'Sem 2', assignedClass: 'A' }
-];
-
-function seedDefaultTeachersInternal(actorName, actorRole) {
-  const existing = readRows('Admins');
-  const existingEmails = new Set(existing.map(a => String(a.email || '').trim().toLowerCase()));
-  const created = [];
-  const now = new Date().toISOString();
-  DEFAULT_TEACHERS.forEach(t => {
-    const email = t.email.toLowerCase();
-    if (existingEmails.has(email)) return;
-    const adminId = nextSequence('ADMIN', 'ADM-', 3);
-    appendObj('Admins', {
-      adminId, fullName: t.fullName, email, passwordHash: sha256Hex(HASH_SALT + ':Adarsh@2027'),
-      role: 'TEACHER', department: t.department, assignedStandard: t.assignedStandard,
-      assignedClass: t.assignedClass, isActive: true, createdAt: now
-    });
-    existingEmails.add(email);
-    created.push(t);
-  });
-  if (created.length > 0) {
-    invalidateAdminCache();
-    auditLog(actorName || 'SYSTEM', actorRole || 'SYSTEM', 'DEFAULT_TEACHERS_SEEDED', 'Admins', `Added ${created.length} teacher(s)`);
-  }
-  return created;
-}
-
-function initialSetup() {
-  const ss = getSS();
-  Object.keys(SHEETS_CONFIG).forEach(name => {
-    let sh = ss.getSheetByName(name);
-    if (!sh) sh = ss.insertSheet(name);
-    ensureSheetHeaders(sh, name);
-  });
-  if (readRows('Settings').length === 0) {
-    appendObj('Settings', { key: 'event_config', schoolName: "Adarsh Educational Campus", eventDate: '2027-02-20', venue: 'Main Auditorium & Sports Complex', strictDocCheck: true, allowGateApprove: true });
-  }
-  if (readRows('Admins').length === 0) {
-    appendObj('Admins', { adminId: 'ADM-001', fullName: 'Principal / Super Admin', email: 'admin@school2027.edu', passwordHash: sha256Hex(HASH_SALT + ':Admin@2027'), role: 'SUPER_ADMIN', department: 'ALL', assignedStandard: 'ALL', assignedClass: 'ALL', isActive: true, createdAt: new Date().toISOString() });
-  }
-  seedDefaultTeachersInternal('SYSTEM', 'SYSTEM');
-  getPrivateFolder();
-}
-
-function getPrivateFolder() {
-  const props = PropertiesService.getScriptProperties();
-  const savedId = props.getProperty('PRIVATE_FOLDER_ID');
-  if (savedId) { try { return DriveApp.getFolderById(savedId); } catch (_) {} }
-  const folders = DriveApp.getFoldersByName(DRIVE_FOLDER_NAME);
-  const folder = folders.hasNext() ? folders.next() : DriveApp.createFolder(DRIVE_FOLDER_NAME);
-  try { folder.setSharing(DriveApp.Access.PRIVATE, DriveApp.Permission.NONE); } catch (_) {}
-  props.setProperty('PRIVATE_FOLDER_ID', folder.getId());
-  return folder;
-}
-
-function saveBase64ToDrive(base64DataUrl, filename) {
-  if (!base64DataUrl) return '';
-  const clean = String(base64DataUrl).replace(/^data:image\/\w+;base64,/, '');
-  const blob = Utilities.newBlob(Utilities.base64Decode(clean), 'image/jpeg', filename);
-  return getPrivateFolder().createFile(blob).getId();
-}
-
-function isNonDrivePlaceholder(fileId) {
-  return !fileId || fileId === 'PHYSICAL_GATE_VERIFIED' || fileId === 'PHYSICAL_GATE_REJECTED' || fileId === 'ADMIN_APPROVED';
-}
-
-function trashDriveFile(fileId) {
-  if (isNonDrivePlaceholder(fileId)) return;
-  try { DriveApp.getFileById(fileId).setTrashed(true); } catch (_) {}
-}
-
-function sha256Hex(str) {
-  const raw = Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, str, Utilities.Charset.UTF_8);
-  return raw.map(b => ('0' + (b & 0xFF).toString(16)).slice(-2)).join('').toUpperCase();
-}
-function secureRandomHex(len) { let out = ''; for (let i = 0; i < len; i++) out += Math.floor(Math.random() * 16).toString(16).toUpperCase(); return out; }
-function computeQrSig(personId, passCode, token) { return sha256Hex(`${QR_HMAC_KEY}:${personId}:${passCode}:${token}`).slice(0, 8); }
-function formatDateIST(d) {
-  const ist = new Date(d.getTime() + 330 * 60000);
-  const dd = String(ist.getUTCDate()).padStart(2, '0');
-  const mm = String(ist.getUTCMonth() + 1).padStart(2, '0');
-  const yyyy = ist.getUTCFullYear();
-  return `${dd}/${mm}/${yyyy}`;
-}
-function formatTimeIST(d) {
-  const ist = new Date(d.getTime() + 330 * 60000);
-  let h = ist.getUTCHours(); const m = String(ist.getUTCMinutes()).padStart(2, '0'); const s = String(ist.getUTCSeconds()).padStart(2, '0');
-  const ampm = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12;
-  return `${String(h).padStart(2, '0')}:${m}:${s} ${ampm}`;
-}
-function normalizeDateYMD(val) {
-  const s = String(val || '').trim();
-  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
-  const m = s.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
-  if (m) return `${m[3]}-${m[2]}-${m[1]}`;
-  return s;
-}
-
-function saveSession(prefix, token, obj) {
-  const key = prefix + token, raw = JSON.stringify({ data: obj, exp: Date.now() + 21600000 });
-  try { CacheService.getScriptCache().put(key, raw, 21600); } catch (_) {}
-  try {
-    const props = PropertiesService.getScriptProperties(); props.setProperty(key, raw);
-    const all = props.getProperties(), keys = Object.keys(all).filter(k => k.startsWith('SESS_') || k.startsWith('STUSESS_'));
-    if (keys.length > 60) {
-      const now = Date.now();
-      keys.forEach(k => { try { const p = JSON.parse(all[k]); if (!p.exp || now > p.exp) props.deleteProperty(k); } catch (_) { props.deleteProperty(k); } });
-    }
-  } catch (_) {}
-}
-
-function getSession(prefix, token) {
-  if (!token) return null;
-  const key = prefix + token; let raw = null;
-  try { raw = CacheService.getScriptCache().get(key); } catch (_) {}
-  if (!raw) { try { raw = PropertiesService.getScriptProperties().getProperty(key); } catch (_) {} }
-  if (!raw) return null;
-  try {
-    const parsed = JSON.parse(raw);
-    if (parsed.exp && Date.now() > parsed.exp) { deleteSession(prefix, token); return null; }
-    return parsed.data || parsed;
-  } catch (_) { return null; }
-}
-
-function deleteSession(prefix, token) {
-  if (!token) return;
-  const key = prefix + token;
-  try { CacheService.getScriptCache().remove(key); } catch (_) {}
-  try { PropertiesService.getScriptProperties().deleteProperty(key); } catch (_) {}
-}
-
-function getSheet(name) {
-  let sh = getSS().getSheetByName(name);
-  if (!sh) { initialSetup(); sh = getSS().getSheetByName(name); }
-  getHeaderLayout(sh, name);
-  return sh;
-}
-
-function readRows(name) {
-  if (_reqCache[name]) return _reqCache[name];
-  const sh = getSheet(name), lastRow = sh.getLastRow();
-  if (lastRow <= 1) { _reqCache[name] = []; return []; }
-  const layout = getHeaderLayout(sh, name);
-  const expected = SHEETS_CONFIG[name];
-  const tz = getTZ();
-  const values = sh.getRange(2, 1, lastRow - 1, layout.length).getValues();
-  const colIdx = expected.map(h => layout.indexOf(h));
-  const rows = new Array(values.length);
-  for (let i = 0; i < values.length; i++) {
-    const row = values[i], obj = { _row: i + 2 };
-    for (let c = 0; c < expected.length; c++) {
-      const h = expected[c], idx = colIdx[c];
-      let val = idx !== -1 ? row[idx] : '';
-      if (val instanceof Date) {
-        if (h === 'entryTime') val = Utilities.formatDate(val, tz, 'hh:mm:ss a');
-        else if (['timestamp','createdAt','updatedAt','issuedAt','revokedAt','lastLoginAt'].includes(h)) val = val.toISOString();
-        else if (h === 'entryDate') val = Utilities.formatDate(val, tz, 'dd/MM/yyyy');
-        else val = Utilities.formatDate(val, tz, 'yyyy-MM-dd');
-      }
-      obj[h] = val;
-    }
-    rows[i] = obj;
-  }
-  _reqCache[name] = rows;
-  return rows;
-}
-
-function objToSheetRow(layout, obj) {
-  return layout.map(h => {
-    const v = obj[h];
-    if (v === undefined || v === null) return '';
-    if ((h === 'entryDate' || h === 'entryTime' || h === 'dob') && typeof v === 'string' && v !== '') return "'" + v;
-    return v;
-  });
-}
-
-function appendObj(name, obj) {
-  appendRowsBatch(name, [obj]);
-}
-
-function appendRowsBatch(name, objs) {
-  if (!objs || objs.length === 0) return;
-  const sh = getSheet(name), layout = getHeaderLayout(sh, name);
-  const startRow = Math.max(2, sh.getLastRow() + 1);
-  const matrix = objs.map(o => objToSheetRow(layout, o));
-  sh.getRange(startRow, 1, matrix.length, layout.length).setValues(matrix);
-  delete _reqCache[name];
-}
-
-function updateRowObj(name, rowIndex, obj) {
-  const sh = getSheet(name), layout = getHeaderLayout(sh, name);
-  sh.getRange(rowIndex, 1, 1, layout.length).setValues([objToSheetRow(layout, obj)]);
-  delete _reqCache[name];
-}
-
-function deleteRowIndex(name, rowIndex) { getSheet(name).deleteRow(rowIndex); delete _reqCache[name]; }
-function deleteMatchingRows(name, predicate) {
-  const matched = readRows(name).filter(predicate).sort((a, b) => b._row - a._row), sh = getSheet(name);
-  matched.forEach(r => sh.deleteRow(r._row));
-  delete _reqCache[name]; return matched;
-}
-
-function nextSequence(key, prefix, pad) {
-  const props = PropertiesService.getScriptProperties();
-  if (!_propsCache) _propsCache = props.getProperties();
-  const propKey = 'SEQ_' + key;
-  const cur = parseInt(_propsCache[propKey] || '0', 10) + 1;
-  _propsCache[propKey] = String(cur);
-  props.setProperty(propKey, String(cur));
-  return prefix + String(cur).padStart(pad, '0');
-}
-
-function auditLog(actor, role, action, target, details) {
-  appendObj('Audit_Logs', { auditId: 'AUD-' + Date.now() + '-' + Math.floor(Math.random() * 999), timestamp: new Date().toISOString(), actor: actor || 'SYSTEM', role: role || 'SYSTEM', action, target: target || '', details: details || '' });
-}
-
-function getCachedAdmins() {
-  const cache = CacheService.getScriptCache(), hit = cache.get('ADMINS_CACHE');
-  if (hit) return JSON.parse(hit);
-  const rows = readRows('Admins');
-  try { cache.put('ADMINS_CACHE', JSON.stringify(rows), 300); } catch (_) {}
-  return rows;
-}
-function invalidateAdminCache() { try { CacheService.getScriptCache().remove('ADMINS_CACHE'); } catch (_) {} }
-
-function getPublicTeachersList() {
-  return readRows('Admins')
-    .filter(a => String(a.role || '').trim().toUpperCase() === 'TEACHER' && (a.isActive === true || String(a.isActive).toUpperCase() === 'TRUE'))
-    .map(a => ({ adminId: String(a.adminId).trim(), fullName: String(a.fullName).trim(), department: String(a.department || 'ALL').trim(), assignedStandard: String(a.assignedStandard || 'ALL').trim(), assignedClass: String(a.assignedClass || 'ALL').trim() }));
-}
-
-function getEventSettings() {
-  const cache = CacheService.getScriptCache(), hit = cache.get('SETTINGS_CACHE');
-  if (hit) return JSON.parse(hit);
-  const rows = readRows('Settings');
-  const cfg = rows.find(r => r.key === 'event_config') || { key: 'event_config', schoolName: "Adarsh Educational Campus", eventDate: '2027-02-20', venue: 'Main Auditorium & Sports Complex', strictDocCheck: true, allowGateApprove: true };
-  try { cache.put('SETTINGS_CACHE', JSON.stringify(cfg), 300); } catch (_) {}
-  return cfg;
-}
-
-function doesTeacherMatchStudent(admin, stu) {
-  if (!admin || String(admin.role || '').trim().toUpperCase() !== 'TEACHER' || !stu) return false;
-  const admId = String(admin.adminId || '').trim();
-  const stuAssignedId = String(stu.assignedTeacherId || '').trim();
-  if (stuAssignedId) return stuAssignedId === admId;
-  if (String(stu.createdByAdminId || '').trim() === admId) return true;
-  if (stu.assignedTeacherName && String(stu.assignedTeacherName).trim().toLowerCase() === String(admin.fullName || '').trim().toLowerCase()) return true;
-  const tDept = String(admin.department || 'ALL').trim().toUpperCase();
-  const tStd = String(admin.assignedStandard || 'ALL').trim().toUpperCase();
-  const tCls = String(admin.assignedClass || 'ALL').trim().toUpperCase();
-  if (tDept === 'ALL' && tStd === 'ALL' && tCls === 'ALL') return false;
-  if (tDept !== 'ALL' && String(stu.department || '').trim().toUpperCase() !== tDept) return false;
-  if (tStd !== 'ALL' && String(stu.standard || '').trim().toUpperCase() !== tStd) return false;
-  const stuCls = String(stu.classDiv || '').trim().toUpperCase();
-  if (tCls !== 'ALL' && stuCls && stuCls !== tCls) return false;
-  if (tCls !== 'ALL' && !stuCls && tStd === 'ALL') return false;
-  return true;
-}
-
-function doGet() { return jsonOut({ ok: true, message: 'School Event Pass 2027 Google Sheets API is running.' }); }
-
-function doPost(e) {
-  _ssRef = null; _ssTz = null; _reqCache = {}; _colMapCache = {}; _propsCache = null;
-  try {
-    const req = JSON.parse(e.postData.contents || '{}'), action = req.action, p = req.payload || {};
-    if (action === 'ping') return jsonOut({ ok: true, message: 'Connected to Google Sheets API.' });
-    if (action === 'getPublicSettings') return jsonOut({ ok: true, settings: getEventSettings(), teachers: getPublicTeachersList() });
-    if (action === 'login') return jsonOut(handleLogin(p));
-    if (action === 'studentLogin') return jsonOut(handleStudentLogin(p));
-
-    if (action === 'studentSignup' || action === 'studentResetPassword') {
-      const lock = LockService.getScriptLock(); lock.waitLock(25000);
-      try {
-        if (action === 'studentSignup') return jsonOut(handleStudentSignup(p));
-        return jsonOut(handleStudentResetPassword(p));
-      } finally { lock.releaseLock(); }
-    }
-
-    if (action.startsWith('student')) {
-      const stuSession = requireStudentSession(req.token);
-      if (action === 'studentMe') return jsonOut({ ok: true, account: stuSession, settings: getEventSettings(), teachers: getPublicTeachersList() });
-      if (action === 'studentLogout') { deleteSession('STUSESS_', req.token); return jsonOut({ ok: true }); }
-      if (action === 'studentGetData') return jsonOut(handleStudentGetData(stuSession));
-      if (action === 'studentGetPrivateImage') return jsonOut(handleStudentGetPrivateImage(stuSession, p));
-
-      const lock = LockService.getScriptLock(); lock.waitLock(25000);
-      try {
-        if (action === 'studentUpdateProfile') return jsonOut(handleStudentUpdateProfile(stuSession, p));
-        if (action === 'studentAddMember') return jsonOut(handleStudentAddMember(stuSession, p));
-        if (action === 'studentUpdateMember') return jsonOut(handleStudentUpdateMember(stuSession, p));
-        if (action === 'studentRemoveMember') return jsonOut(handleStudentRemoveMember(stuSession, p));
-        if (action === 'studentUploadDocument') return jsonOut(handleStudentUploadDocument(stuSession, p));
-        if (action === 'studentGenerateQR') return jsonOut(handleStudentGenerateQR(stuSession, p));
-        return jsonOut({ ok: false, error: 'Unknown student action: ' + action });
-      } finally { lock.releaseLock(); }
-    }
-
-    const session = requireSession(req.token);
-    if (action === 'me') return jsonOut({ ok: true, admin: session, settings: getEventSettings() });
-    if (action === 'logout') { deleteSession('SESS_', req.token); auditLog(session.fullName, session.role, 'ADMIN_LOGOUT', session.email, 'Signed out'); return jsonOut({ ok: true }); }
-    if (action === 'getData') return jsonOut(handleGetData(session));
-    if (action === 'getPrivateImage') return jsonOut(handleGetPrivateImage(session, p));
-    if (action === 'lookupQR') return jsonOut(handleLookupQR(session, p));
-    if (action === 'getAuditLogs') return jsonOut(handleGetAuditLogs(session));
-
-    const lock = LockService.getScriptLock(); lock.waitLock(25000);
-    try {
-      if (action === 'registerStudent') return jsonOut(handleRegisterStudent(session, p));
-      if (action === 'deleteFamily') return jsonOut(handleDeleteFamily(session, p));
-      if (action === 'addMember') return jsonOut(handleAddMember(session, p));
-      if (action === 'updateMember') return jsonOut(handleUpdateMember(session, p));
-      if (action === 'removeMember') return jsonOut(handleRemoveMember(session, p));
-      if (action === 'uploadDocument') return jsonOut(handleUploadDocument(session, p));
-      if (action === 'verifyDocument') return jsonOut(handleVerifyDocument(session, p));
-      if (action === 'revokeQR') return jsonOut(handleRevokeQR(session, p));
-      if (action === 'replaceQR') return jsonOut(handleReplaceQR(session, p));
-      if (action === 'bulkGenerateQRs') return jsonOut(handleBulkGenerateQRs(session));
-      if (action === 'confirmEntry') return jsonOut(handleConfirmEntry(session, p));
-      if (action === 'rejectEntry') return jsonOut(handleRejectEntry(session, p));
-      if (action === 'resetEntry') return jsonOut(handleResetEntry(session, p));
-      if (action === 'saveSettings') return jsonOut(handleSaveSettings(session, p));
-      if (action === 'createAdmin') return jsonOut(handleCreateAdmin(session, p));
-      if (action === 'seedDefaultTeachers') {
-        if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-        const added = seedDefaultTeachersInternal(session.fullName, session.role);
-        return jsonOut({ ok: true, count: added.length, added });
-      }
-      if (action === 'updateAdmin') return jsonOut(handleUpdateAdmin(session, p));
-      if (action === 'deleteAdmin') return jsonOut(handleDeleteAdmin(session, p));
-      if (action === 'deleteStudentAccount') return jsonOut(handleDeleteStudentAccount(session, p));
-      if (action === 'adminResetStudentPass') return jsonOut(handleAdminResetStudentPass(session, p));
-      return jsonOut({ ok: false, error: 'Unknown action: ' + action });
-    } finally { lock.releaseLock(); }
-  } catch (err) {
-    return jsonOut({ ok: false, error: err.message || String(err) });
-  }
-}
-
-function jsonOut(obj) { return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON); }
-
-function handleLogin(p) {
-  const email = String(p.email || '').trim().toLowerCase(), passHash = sha256Hex(HASH_SALT + ':' + String(p.password || ''));
-  const found = readRows('Admins').find(a => String(a.email).trim().toLowerCase() === email && a.passwordHash === passHash);
-  if (!found) throw new Error('Invalid email or password.');
-  if (found.isActive !== true && String(found.isActive).toUpperCase() !== 'TRUE') throw new Error('This account has been disabled.');
-  const token = secureRandomHex(24);
-  const safeAdmin = { adminId: String(found.adminId).trim(), fullName: found.fullName, email: found.email, role: String(found.role).trim().toUpperCase(), department: found.department || 'ALL', assignedStandard: found.assignedStandard || 'ALL', assignedClass: found.assignedClass || 'ALL' };
-  saveSession('SESS_', token, safeAdmin);
-  auditLog(safeAdmin.fullName, safeAdmin.role, 'ADMIN_LOGIN', safeAdmin.email, `Signed in (${safeAdmin.department})`);
-  return { ok: true, sessionToken: token, admin: safeAdmin, settings: getEventSettings() };
-}
-
-function requireSession(token) {
-  const sess = getSession('SESS_', token);
-  if (!sess) throw new Error('Session expired. Please sign in again.');
-  const fresh = getCachedAdmins().find(a => String(a.adminId).trim() === String(sess.adminId).trim());
-  if (!fresh || (fresh.isActive !== true && String(fresh.isActive).toUpperCase() !== 'TRUE')) throw new Error('Account disabled.');
-  return { adminId: String(fresh.adminId).trim(), fullName: fresh.fullName, email: fresh.email, role: String(fresh.role).trim().toUpperCase(), department: fresh.department || 'ALL', assignedStandard: fresh.assignedStandard || 'ALL', assignedClass: fresh.assignedClass || 'ALL' };
-}
-
-function resolveTeacherInfo(teacherId, fallbackStu) {
-  const admins = readRows('Admins').filter(a => String(a.role || '').trim().toUpperCase() === 'TEACHER' && (a.isActive === true || String(a.isActive).toUpperCase() === 'TRUE'));
-  const tid = String(teacherId || '').trim();
-  if (tid) {
-    const t = admins.find(a => String(a.adminId).trim() === tid);
-    if (t) return { id: String(t.adminId).trim(), name: String(t.fullName).trim() };
-  }
-  if (fallbackStu) {
-    const matches = admins.filter(a => doesTeacherMatchStudent({ adminId: String(a.adminId).trim(), fullName: a.fullName, role: 'TEACHER', department: a.department || 'ALL', assignedStandard: a.assignedStandard || 'ALL', assignedClass: a.assignedClass || 'ALL' }, fallbackStu));
-    if (matches.length === 1) return { id: String(matches[0].adminId).trim(), name: String(matches[0].fullName).trim() };
-  }
-  return { id: '', name: '' };
-}
-
-function handleStudentSignup(p) {
-  const email = String(p.email || '').trim().toLowerCase(), password = String(p.password || '');
-  if (!email || !email.includes('@')) throw new Error('Valid email ID is required.');
-  if (password.length < 6) throw new Error('Password must be at least 6 characters.');
-  if (readRows('Student_Accounts').some(a => String(a.email).trim().toLowerCase() === email)) throw new Error('An account with this email already exists. Please use Student Login.');
-  const dup = readRows('Students').find(s => p.rollNumber && String(s.department) === String(p.department) && String(s.standard) === String(p.standard) && String(s.classDiv || '').toUpperCase() === String(p.classDiv || '').toUpperCase() && String(s.rollNumber).toLowerCase() === String(p.rollNumber).toLowerCase());
-  if (dup) throw new Error(`Roll #${p.rollNumber} in ${p.department} (${p.standard}) is already registered.`);
-
-  const tInfo = resolveTeacherInfo(p.assignedTeacherId, { department: p.department, standard: p.standard, classDiv: String(p.classDiv || '').toUpperCase() });
-  const familyId = nextSequence('FAMILY', 'FAM-2027-', 3), studentId = nextSequence('STUDENT', 'STU-2027-', 4), accountId = nextSequence('STUACC', 'SACC-', 4), now = new Date().toISOString();
-  appendObj('Families', { familyId, primaryStudentId: studentId, createdByAdminId: tInfo.id || 'SELF', createdByName: tInfo.name || 'Student Self-Portal', createdAt: now });
-  appendObj('Students', { studentId, familyId, createdByAdminId: tInfo.id || 'SELF', createdByName: tInfo.name || 'Student Self-Portal', fullName: p.fullName, fatherName: p.fatherName || '', motherName: p.motherName || '', dob: p.dob, gender: p.gender, standard: p.standard, classDiv: String(p.classDiv || '').toUpperCase(), department: p.department, rollNumber: p.rollNumber, schoolName: p.schoolName, contact: p.contact || '', email, createdAt: now, registrationSource: 'SELF', assignedTeacherId: tInfo.id, assignedTeacherName: tInfo.name });
-
-  const stuPersonId = nextSequence('PERSON', 'PER-2027-', 4), photoFileId = p.photoBase64 ? saveBase64ToDrive(p.photoBase64, `${stuPersonId}_photo.jpg`) : '';
-  appendObj('Persons', { personId: stuPersonId, familyId, createdByAdminId: tInfo.id || 'SELF', createdByName: tInfo.name || 'Student Self-Portal', fullName: p.fullName, relationship: 'Student', gender: p.gender, dob: p.dob, phone: p.contact || '', photoFileId, registrationStatus: 'REGISTERED', createdAt: now });
-  appendObj('Student_Accounts', { accountId, email, passwordHash: sha256Hex(HASH_SALT + ':' + password), studentId, familyId, isActive: true, createdAt: now, lastLoginAt: now });
-
-  const token = secureRandomHex(24), safeAcc = { accountId, email, studentId, familyId };
-  saveSession('STUSESS_', token, safeAcc);
-  auditLog(p.fullName, 'STUDENT', 'STUDENT_SELF_REGISTERED', studentId, `Self-registered (${p.department}/${p.standard}) Teacher: ${tInfo.name || 'None'}`);
-  return { ok: true, sessionToken: token, account: safeAcc, settings: getEventSettings(), teachers: getPublicTeachersList() };
-}
-
-function handleStudentLogin(p) {
-  const email = String(p.email || '').trim().toLowerCase(), passHash = sha256Hex(HASH_SALT + ':' + String(p.password || ''));
-  const found = readRows('Student_Accounts').find(a => String(a.email).trim().toLowerCase() === email && a.passwordHash === passHash);
-  if (!found) throw new Error('Invalid student email or password.');
-  if (found.isActive !== true && String(found.isActive).toUpperCase() !== 'TRUE') throw new Error('This student account is disabled.');
-  found.lastLoginAt = new Date().toISOString(); updateRowObj('Student_Accounts', found._row, found);
-  const token = secureRandomHex(24), safeAcc = { accountId: found.accountId, email: found.email, studentId: found.studentId, familyId: found.familyId };
-  saveSession('STUSESS_', token, safeAcc);
-  auditLog(found.email, 'STUDENT', 'STUDENT_LOGIN', found.studentId, `Signed in (${found.familyId})`);
-  return { ok: true, sessionToken: token, account: safeAcc, settings: getEventSettings(), teachers: getPublicTeachersList() };
-}
-
-function handleStudentResetPassword(p) {
-  const email = String(p.email || '').trim().toLowerCase(), dob = normalizeDateYMD(p.dob), roll = String(p.rollNumber || '').trim().toLowerCase(), newPass = String(p.newPassword || '');
-  if (newPass.length < 6) throw new Error('New password must be at least 6 characters.');
-  const acc = readRows('Student_Accounts').find(a => String(a.email).trim().toLowerCase() === email);
-  if (!acc) throw new Error('No student account found with this email.');
-  const stu = readRows('Students').find(s => s.studentId === acc.studentId || s.familyId === acc.familyId);
-  if (!stu) throw new Error('Student record not found.');
-  if (normalizeDateYMD(stu.dob) !== dob || String(stu.rollNumber || '').trim().toLowerCase() !== roll) throw new Error('Verification failed! Date of Birth or Roll Number does not match our records.');
-  acc.passwordHash = sha256Hex(HASH_SALT + ':' + newPass); updateRowObj('Student_Accounts', acc._row, acc);
-  auditLog(email, 'STUDENT', 'STUDENT_PASSWORD_RESET', acc.studentId, 'Password reset via DOB & Roll verification');
-  return { ok: true };
-}
-
-function requireStudentSession(token) {
-  const sess = getSession('STUSESS_', token);
-  if (!sess) throw new Error('Student session expired. Please sign in again.');
-  const fresh = readRows('Student_Accounts').find(a => a.accountId === sess.accountId);
-  if (!fresh || (fresh.isActive !== true && String(fresh.isActive).toUpperCase() !== 'TRUE')) throw new Error('Student account disabled or deleted.');
-  return { accountId: fresh.accountId, email: fresh.email, studentId: fresh.studentId, familyId: fresh.familyId };
-}
-
-function handleStudentGetData(stuSession) {
-  const famId = stuSession.familyId, family = readRows('Families').find(f => f.familyId === famId) || null, student = readRows('Students').find(s => s.familyId === famId) || null, persons = readRows('Persons').filter(p => p.familyId === famId), perIds = new Set(persons.map(p => p.personId));
-  return { ok: true, account: stuSession, family, student, persons, documents: readRows('Documents').filter(d => perIds.has(d.personId)), qr_codes: readRows('QR_Codes').filter(q => perIds.has(q.personId)), entry_logs: readRows('Entry_Logs').filter(e => perIds.has(e.personId)), settings: getEventSettings(), teachers: getPublicTeachersList() };
-}
-
-function handleStudentGetPrivateImage(stuSession, p) {
-  const fileId = String(p.fileId || '').trim();
-  if (isNonDrivePlaceholder(fileId)) return { ok: true, dataUrl: null };
-  const allowed = readRows('Persons').some(x => x.familyId === stuSession.familyId && x.photoFileId === fileId) || readRows('Documents').some(d => d.familyId === stuSession.familyId && (d.frontFileId === fileId || d.backFileId === fileId));
-  if (!allowed) throw new Error('Access denied for this file.');
-  const blob = DriveApp.getFileById(fileId).getBlob();
-  return { ok: true, dataUrl: 'data:' + blob.getContentType() + ';base64,' + Utilities.base64Encode(blob.getBytes()) };
-}
-
-function handleStudentUpdateProfile(stuSession, p) {
-  const stu = readRows('Students').find(s => s.familyId === stuSession.familyId); if (!stu) throw new Error('Student record not found.');
-  const primaryPer = readRows('Persons').find(x => x.familyId === stuSession.familyId && x.relationship === 'Student');
-  if (primaryPer) {
-    const stuDoc = readRows('Documents').find(d => d.personId === primaryPer.personId);
-    if (stuDoc && stuDoc.status === 'APPROVED') throw new Error('Your details are already approved by Admin or Teacher and cannot be edited or re-uploaded.');
-  }
-  const dup = readRows('Students').find(s => s.familyId !== stuSession.familyId && p.rollNumber && String(s.department) === String(p.department) && String(s.standard) === String(p.standard) && String(s.classDiv || '').toUpperCase() === String(p.classDiv || '').toUpperCase() && String(s.rollNumber).toLowerCase() === String(p.rollNumber).toLowerCase());
-  if (dup) throw new Error(`Roll #${p.rollNumber} in ${p.department} (${p.standard}) is already taken.`);
-  const tInfo = resolveTeacherInfo(p.assignedTeacherId, { department: p.department, standard: p.standard, classDiv: String(p.classDiv || '').toUpperCase() });
-  stu.fullName = p.fullName; stu.fatherName = p.fatherName || ''; stu.motherName = p.motherName || ''; stu.dob = p.dob; stu.gender = p.gender; stu.department = p.department; stu.standard = p.standard; stu.classDiv = String(p.classDiv || '').toUpperCase(); stu.rollNumber = p.rollNumber; stu.schoolName = p.schoolName; stu.contact = p.contact || '';
-  if (p.assignedTeacherId !== undefined) { stu.assignedTeacherId = tInfo.id; stu.assignedTeacherName = tInfo.name; if (tInfo.id) { stu.createdByAdminId = tInfo.id; stu.createdByName = tInfo.name; } }
-  updateRowObj('Students', stu._row, stu);
-  const fam = readRows('Families').find(f => f.familyId === stuSession.familyId);
-  if (fam && tInfo.id) { fam.createdByAdminId = tInfo.id; fam.createdByName = tInfo.name; updateRowObj('Families', fam._row, fam); }
-  if (primaryPer) {
-    primaryPer.fullName = p.fullName; primaryPer.gender = p.gender; primaryPer.dob = p.dob; primaryPer.phone = p.contact || '';
-    if (tInfo.id) { primaryPer.createdByAdminId = tInfo.id; primaryPer.createdByName = tInfo.name; }
-    if (p.photoBase64) { trashDriveFile(primaryPer.photoFileId); primaryPer.photoFileId = saveBase64ToDrive(p.photoBase64, `${primaryPer.personId}_photo.jpg`); }
-    updateRowObj('Persons', primaryPer._row, primaryPer);
-  }
-  if (p.newPassword && String(p.newPassword).length >= 6) {
-    const acc = readRows('Student_Accounts').find(a => a.accountId === stuSession.accountId);
-    if (acc) { acc.passwordHash = sha256Hex(HASH_SALT + ':' + p.newPassword); updateRowObj('Student_Accounts', acc._row, acc); }
-  }
-  auditLog(p.fullName, 'STUDENT', 'STUDENT_PROFILE_UPDATED', stu.studentId, `Updated (${p.department}/${p.standard})`);
-  return { ok: true };
-}
-
-function handleStudentAddMember(stuSession, p) {
-  const famAll = readRows('Persons').filter(x => x.familyId === stuSession.familyId), nonStu = famAll.filter(x => x.relationship !== 'Student');
-  if (nonStu.length >= MAX_STUDENT_FAMILY_MEMBERS || famAll.length >= (MAX_STUDENT_FAMILY_MEMBERS + 1)) throw new Error(`Maximum 5 persons total (Student + ${MAX_STUDENT_FAMILY_MEMBERS} family members) allowed.`);
-  const rel = String(p.relationship || '').trim(); if (!rel || rel === 'Student') throw new Error('Invalid family relationship.');
-  const stu = readRows('Students').find(s => s.familyId === stuSession.familyId), personId = nextSequence('PERSON', 'PER-2027-', 4), photoFileId = p.photoBase64 ? saveBase64ToDrive(p.photoBase64, `${personId}_photo.jpg`) : '';
-  const now = new Date().toISOString();
-  const person = { personId, familyId: stuSession.familyId, createdByAdminId: (stu && stu.assignedTeacherId) || 'SELF', createdByName: (stu && stu.assignedTeacherName) || 'Student Self-Portal', fullName: p.fullName, relationship: rel, gender: p.gender, dob: '', phone: p.phone || '', photoFileId, registrationStatus: 'REGISTERED', createdAt: now };
-  appendObj('Persons', person);
-  let docSaved = false;
-  if (p.docFrontBase64) {
-    const frontFileId = saveBase64ToDrive(p.docFrontBase64, `${personId}_doc_front.jpg`);
-    const backFileId = p.docBackBase64 ? saveBase64ToDrive(p.docBackBase64, `${personId}_doc_back.jpg`) : '';
-    const docType = String(p.docType || 'Masked Aadhaar').trim() || 'Masked Aadhaar';
-    appendObj('Documents', { docId: 'DOC-' + personId, personId, familyId: stuSession.familyId, docType, frontFileId, backFileId, consentGiven: !!p.consentGiven, status: 'PENDING', rejectionReason: '', verifiedBy: '', updatedAt: now });
-    docSaved = true;
-    auditLog(stuSession.email, 'STUDENT', 'STUDENT_DOCUMENT_UPLOADED', personId, docType);
-  }
-  auditLog(stuSession.email, 'STUDENT', 'STUDENT_ADDED_MEMBER', personId, `Added ${p.fullName} (${rel}) to ${stuSession.familyId}${docSaved ? ' with ID doc' : ''}`);
-  return { ok: true, person, docSaved };
-}
-
-function handleStudentUpdateMember(stuSession, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId && x.familyId === stuSession.familyId); if (!person) throw new Error('Family member not found.');
-  const existingDoc = readRows('Documents').find(d => d.personId === person.personId);
-  if (existingDoc && existingDoc.status === 'APPROVED') throw new Error('This member is already approved by Admin or Teacher. Editing and re-uploading are not allowed.');
-  person.fullName = p.fullName; if (person.relationship !== 'Student' && p.relationship && p.relationship !== 'Student') person.relationship = p.relationship;
-  person.gender = p.gender; person.phone = p.phone || '';
-  if (p.photoBase64) { trashDriveFile(person.photoFileId); person.photoFileId = saveBase64ToDrive(p.photoBase64, `${person.personId}_photo.jpg`); }
-  updateRowObj('Persons', person._row, person);
-  let docSaved = false;
-  if (p.docFrontBase64) {
-    const frontFileId = saveBase64ToDrive(p.docFrontBase64, `${person.personId}_doc_front.jpg`);
-    const backFileId = p.docBackBase64 ? saveBase64ToDrive(p.docBackBase64, `${person.personId}_doc_back.jpg`) : '';
-    const docType = String(p.docType || 'Masked Aadhaar').trim() || 'Masked Aadhaar';
-    const existing = readRows('Documents').find(d => d.personId === person.personId);
-    if (existing) { trashDriveFile(existing.frontFileId); trashDriveFile(existing.backFileId); }
-    const rec = { docId: 'DOC-' + person.personId, personId: person.personId, familyId: stuSession.familyId, docType, frontFileId, backFileId, consentGiven: !!p.consentGiven, status: 'PENDING', rejectionReason: '', verifiedBy: '', updatedAt: new Date().toISOString() };
-    if (existing) updateRowObj('Documents', existing._row, rec); else appendObj('Documents', rec);
-    readRows('QR_Codes').filter(q => q.personId === person.personId && q.status === 'ACTIVE').forEach(q => { q.status = 'REVOKED'; q.revokeReason = 'ID re-uploaded, pending re-approval'; q.revokedAt = new Date().toISOString(); updateRowObj('QR_Codes', q._row, q); });
-    docSaved = true;
-    auditLog(stuSession.email, 'STUDENT', 'STUDENT_DOCUMENT_UPLOADED', person.personId, docType);
-  }
-  auditLog(stuSession.email, 'STUDENT', 'STUDENT_UPDATED_MEMBER', person.personId, `Updated ${person.fullName}`);
-  return { ok: true, docSaved };
-}
-
-function handleStudentRemoveMember(stuSession, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId && x.familyId === stuSession.familyId); if (!person) throw new Error('Member not found.');
-  if (person.relationship === 'Student') throw new Error('You cannot remove the primary student.');
-  const existingDoc = readRows('Documents').find(d => d.personId === person.personId);
-  if (existingDoc && existingDoc.status === 'APPROVED') throw new Error('Approved family members cannot be removed.');
-  deleteRowIndex('Persons', person._row); trashDriveFile(person.photoFileId);
-  deleteMatchingRows('Entry_Logs', e => e.personId === p.personId);
-  deleteMatchingRows('Documents', d => d.personId === p.personId).forEach(d => { trashDriveFile(d.frontFileId); trashDriveFile(d.backFileId); });
-  readRows('QR_Codes').filter(q => q.personId === p.personId && q.status === 'ACTIVE').forEach(q => { q.status = 'REVOKED'; q.revokeReason = 'Member removed by student'; q.revokedAt = new Date().toISOString(); updateRowObj('QR_Codes', q._row, q); });
-  auditLog(stuSession.email, 'STUDENT', 'STUDENT_REMOVED_MEMBER', p.personId, `Removed from ${stuSession.familyId}`);
-  return { ok: true };
-}
-
-function handleStudentUploadDocument(stuSession, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId && x.familyId === stuSession.familyId); if (!person) throw new Error('Person not found in your family.');
-  const existing = readRows('Documents').find(d => d.personId === p.personId);
-  if (existing && existing.status === 'APPROVED') throw new Error('Document is already approved by Admin or Teacher and cannot be re-uploaded.');
-  const frontFileId = saveBase64ToDrive(p.frontBase64, `${person.personId}_doc_front.jpg`), backFileId = p.backBase64 ? saveBase64ToDrive(p.backBase64, `${person.personId}_doc_back.jpg`) : '';
-  if (existing) { trashDriveFile(existing.frontFileId); trashDriveFile(existing.backFileId); }
-  const rec = { docId: 'DOC-' + p.personId, personId: p.personId, familyId: stuSession.familyId, docType: p.docType, frontFileId, backFileId, consentGiven: !!p.consentGiven, status: 'PENDING', rejectionReason: '', verifiedBy: '', updatedAt: new Date().toISOString() };
-  if (existing) updateRowObj('Documents', existing._row, rec); else appendObj('Documents', rec);
-  auditLog(stuSession.email, 'STUDENT', 'STUDENT_DOCUMENT_UPLOADED', p.personId, p.docType);
-  return { ok: true };
-}
-
-function handleStudentGenerateQR(stuSession, p) {
-  throw new Error('QR passes cannot be generated by users. Your QR pass will be automatically generated and shown once approved by Admin or Teacher.');
-}
-
-function handleGetData(session) {
-  let families = [], students = [], persons = [], documents = [], qr_codes = [], entry_logs = [], admins = [], studentAccounts = [];
-  if (session.role === 'SCANNER') return { ok: true, families, students, persons, documents, qr_codes, entry_logs, admins, studentAccounts, settings: getEventSettings() };
-  families = readRows('Families'); students = readRows('Students'); persons = readRows('Persons'); documents = readRows('Documents'); qr_codes = readRows('QR_Codes'); entry_logs = readRows('Entry_Logs');
-  if (session.role === 'TEACHER') {
-    students = students.filter(s => doesTeacherMatchStudent(session, s));
-    const famIds = new Set(students.map(s => String(s.familyId).trim()));
-    families = families.filter(f => famIds.has(String(f.familyId).trim()));
-    persons = persons.filter(p => famIds.has(String(p.familyId).trim()));
-    const perIds = new Set(persons.map(p => String(p.personId).trim()));
-    documents = documents.filter(d => perIds.has(String(d.personId).trim()));
-    qr_codes = qr_codes.filter(q => perIds.has(String(q.personId).trim()));
-    entry_logs = entry_logs.filter(e => perIds.has(String(e.personId).trim()));
-  } else if (session.role === 'SUPER_ADMIN') {
-    admins = readRows('Admins').map(a => ({ adminId: a.adminId, fullName: a.fullName, email: a.email, role: a.role, department: a.department || 'ALL', assignedStandard: a.assignedStandard || 'ALL', assignedClass: a.assignedClass || 'ALL', isActive: a.isActive }));
-  }
-  if (['SUPER_ADMIN', 'TEACHER'].includes(session.role)) {
-    const stuMap = Object.fromEntries(students.map(s => [String(s.studentId).trim(), s]));
-    const famStuMap = Object.fromEntries(students.map(s => [String(s.familyId).trim(), s]));
-    studentAccounts = readRows('Student_Accounts').filter(a => !!stuMap[String(a.studentId).trim()] || !!famStuMap[String(a.familyId).trim()]).map(a => {
-      const st = stuMap[String(a.studentId).trim()] || famStuMap[String(a.familyId).trim()] || {};
-      return { accountId: a.accountId, email: a.email, studentId: a.studentId, familyId: a.familyId, fullName: st.fullName || '', department: st.department || '', standard: st.standard || '', classDiv: st.classDiv || '', assignedTeacherName: st.assignedTeacherName || st.createdByName || '', isActive: a.isActive, createdAt: a.createdAt, lastLoginAt: a.lastLoginAt };
-    });
-  }
-  return { ok: true, families, students, persons, documents, qr_codes, entry_logs, admins, studentAccounts, settings: getEventSettings() };
-}
-
-function handleGetPrivateImage(session, p) {
-  const fileId = String(p.fileId || '').trim();
-  if (isNonDrivePlaceholder(fileId)) return { ok: true, dataUrl: null };
-  if (session.role === 'TEACHER') {
-    const allowedFamIds = new Set(readRows('Students').filter(s => doesTeacherMatchStudent(session, s)).map(s => s.familyId));
-    const inPer = readRows('Persons').some(x => x.photoFileId === fileId && allowedFamIds.has(x.familyId));
-    const inDoc = readRows('Documents').some(d => (d.frontFileId === fileId || d.backFileId === fileId) && allowedFamIds.has(d.familyId));
-    if (!inPer && !inDoc) throw new Error('Access denied for this file.');
-  }
-  const blob = DriveApp.getFileById(fileId).getBlob();
-  return { ok: true, dataUrl: 'data:' + blob.getContentType() + ';base64,' + Utilities.base64Encode(blob.getBytes()) };
-}
-
-function buildQrObject(person) {
-  const passCode = nextSequence('PASS', 'EVT27-A', 3), token = secureRandomHex(16), sig = computeQrSig(person.personId, passCode, token);
-  return { qrId: 'QR-' + person.personId + '-' + Date.now() + '-' + Math.floor(Math.random() * 99), personId: person.personId, familyId: person.familyId, passCode, token, sig, payload: `EVT27|${passCode}|${token}|${sig}`, status: 'ACTIVE', revokeReason: '', issuedAt: new Date().toISOString(), revokedAt: '' };
-}
-
-function createQrRecord(person) {
-  const qr = buildQrObject(person);
-  appendObj('QR_Codes', qr);
-  return qr;
-}
-
-function handleRegisterStudent(session, p) {
-  if (!['SUPER_ADMIN', 'TEACHER'].includes(session.role)) throw new Error('Not authorized.');
-  if (session.role === 'TEACHER') {
-    const candidate = { createdByAdminId: session.adminId, department: p.department, standard: p.standard, classDiv: p.classDiv };
-    if (!doesTeacherMatchStudent(session, candidate)) throw new Error(`You can only register students for your assigned Department/Class (${session.department} | ${session.assignedStandard} | ${session.assignedClass}).`);
-  }
-  const email = String(p.email || '').trim().toLowerCase(), password = String(p.password || '');
-  if (password) {
-    if (!email || !email.includes('@')) throw new Error('Valid Student Login Email is required when setting a password.');
-    if (password.length < 6) throw new Error('Student Login Password must be at least 6 characters.');
-    if (readRows('Student_Accounts').some(a => String(a.email).trim().toLowerCase() === email)) throw new Error(`Login email ${email} is already registered.`);
-  }
-  const dup = readRows('Students').find(s => {
-    const sameRoll = p.rollNumber && String(s.department) === String(p.department) && String(s.standard) === String(p.standard) && String(s.classDiv || '').toUpperCase() === String(p.classDiv || '').toUpperCase() && String(s.rollNumber).toLowerCase() === String(p.rollNumber).toLowerCase();
-    const sameContact = p.contact && String(s.fullName).toLowerCase() === String(p.fullName).toLowerCase() && String(s.contact) === String(p.contact);
-    return sameRoll || sameContact;
-  });
-  if (dup) throw new Error(`Duplicate detected! ${dup.fullName} (${dup.studentId}) is already registered.`);
-
-  const familyId = nextSequence('FAMILY', 'FAM-2027-', 3), studentId = nextSequence('STUDENT', 'STU-2027-', 4), now = new Date().toISOString();
-  let assId = session.role === 'TEACHER' ? session.adminId : '', assName = session.role === 'TEACHER' ? session.fullName : '';
-  if (session.role === 'SUPER_ADMIN') {
-    const ti = resolveTeacherInfo(p.assignedTeacherId, { department: p.department, standard: p.standard, classDiv: String(p.classDiv || '').toUpperCase() });
-    assId = ti.id; assName = ti.name;
-  }
-  const ownerId = assId || session.adminId, ownerName = assName || session.fullName;
-
-  appendObj('Families', { familyId, primaryStudentId: studentId, createdByAdminId: ownerId, createdByName: ownerName, createdAt: now });
-  appendObj('Students', { studentId, familyId, createdByAdminId: ownerId, createdByName: ownerName, fullName: p.fullName, fatherName: p.fatherName || '', motherName: p.motherName || '', dob: p.dob, gender: p.gender, standard: p.standard, classDiv: String(p.classDiv || '').toUpperCase(), department: p.department, rollNumber: p.rollNumber, schoolName: p.schoolName, contact: p.contact || '', email, createdAt: now, registrationSource: 'STAFF', assignedTeacherId: assId, assignedTeacherName: assName });
-
-  if (password && email) {
-    appendObj('Student_Accounts', { accountId: nextSequence('STUACC', 'SACC-', 4), email, passwordHash: sha256Hex(HASH_SALT + ':' + password), studentId, familyId, isActive: true, createdAt: now, lastLoginAt: '' });
-  }
-
-  const stuPersonId = nextSequence('PERSON', 'PER-2027-', 4), photoFileId = p.photoBase64 ? saveBase64ToDrive(p.photoBase64, `${stuPersonId}_photo.jpg`) : '';
-  const newPersons = [{ personId: stuPersonId, familyId, createdByAdminId: ownerId, createdByName: ownerName, fullName: p.fullName, relationship: 'Student', gender: p.gender, dob: p.dob, phone: p.contact || '', photoFileId, registrationStatus: 'REGISTERED', createdAt: now }];
-
-  if (p.autoAddParents) {
-    if (String(p.fatherName || '').trim()) newPersons.push({ personId: nextSequence('PERSON', 'PER-2027-', 4), familyId, createdByAdminId: ownerId, createdByName: ownerName, fullName: p.fatherName.trim(), relationship: 'Father', gender: 'Male', dob: '', phone: p.contact || '', photoFileId: '', registrationStatus: 'REGISTERED', createdAt: now });
-    if (String(p.motherName || '').trim()) newPersons.push({ personId: nextSequence('PERSON', 'PER-2027-', 4), familyId, createdByAdminId: ownerId, createdByName: ownerName, fullName: p.motherName.trim(), relationship: 'Mother', gender: 'Female', dob: '', phone: p.contact || '', photoFileId: '', registrationStatus: 'REGISTERED', createdAt: now });
-  }
-  appendRowsBatch('Persons', newPersons);
-  if (p.autoIssueQr) {
-    appendRowsBatch('Documents', newPersons.map(per => ({ docId: 'DOC-' + per.personId, personId: per.personId, familyId, docType: 'Approved by Admin / Teacher', frontFileId: 'ADMIN_APPROVED', backFileId: '', consentGiven: true, status: 'APPROVED', rejectionReason: '', verifiedBy: session.adminId, updatedAt: now })));
-    appendRowsBatch('QR_Codes', newPersons.map(per => buildQrObject(per)));
-  }
-
-  auditLog(session.fullName, session.role, 'STUDENT_REGISTERED', studentId, `Registered ${p.fullName} (${p.department})${password ? ' + Portal Login' : ''}`);
-  return { ok: true, familyId, studentId };
-}
-
-function assertFamilyOwner(session, familyId) {
-  if (session.role === 'SUPER_ADMIN') return;
-  if (session.role !== 'TEACHER') throw new Error('Not authorized.');
-  const stu = readRows('Students').find(s => s.familyId === familyId);
-  if (!stu || !doesTeacherMatchStudent(session, stu)) throw new Error('Access denied: This student belongs to another teacher/class.');
-}
-
-function handleDeleteFamily(session, p) {
-  const familyId = p.familyId; if (!familyId) throw new Error('Family ID required.');
-  assertFamilyOwner(session, familyId);
-  const stu = readRows('Students').find(s => s.familyId === familyId);
-  const removedPersons = deleteMatchingRows('Persons', x => x.familyId === familyId);
-  const removedDocs = deleteMatchingRows('Documents', x => x.familyId === familyId);
-  deleteMatchingRows('Entry_Logs', x => x.familyId === familyId);
-  deleteMatchingRows('QR_Codes', x => x.familyId === familyId);
-  deleteMatchingRows('Student_Accounts', x => x.familyId === familyId);
-  deleteMatchingRows('Students', x => x.familyId === familyId);
-  deleteMatchingRows('Families', x => x.familyId === familyId);
-  removedPersons.forEach(per => trashDriveFile(per.photoFileId));
-  removedDocs.forEach(doc => { trashDriveFile(doc.frontFileId); trashDriveFile(doc.backFileId); });
-  auditLog(session.fullName, session.role, 'FAMILY_DELETED', familyId, `Deleted family (${stu ? stu.fullName : ''})`);
-  return { ok: true };
-}
-
-function handleAddMember(session, p) {
-  assertFamilyOwner(session, p.familyId);
-  const fam = readRows('Families').find(f => f.familyId === p.familyId), personId = nextSequence('PERSON', 'PER-2027-', 4), photoFileId = p.photoBase64 ? saveBase64ToDrive(p.photoBase64, `${personId}_photo.jpg`) : '';
-  const now = new Date().toISOString();
-  const person = { personId, familyId: p.familyId, createdByAdminId: fam ? fam.createdByAdminId : session.adminId, createdByName: fam ? fam.createdByName : session.fullName, fullName: p.fullName, relationship: p.relationship, gender: p.gender, dob: '', phone: p.phone || '', photoFileId, registrationStatus: 'REGISTERED', createdAt: now };
-  appendObj('Persons', person);
-  const approveNow = !!p.approveAndIssueQr;
-  let docSaved = false;
-  if (p.docFrontBase64) {
-    const frontFileId = saveBase64ToDrive(p.docFrontBase64, `${personId}_doc_front.jpg`);
-    const backFileId = p.docBackBase64 ? saveBase64ToDrive(p.docBackBase64, `${personId}_doc_back.jpg`) : '';
-    const docType = String(p.docType || 'Masked Aadhaar').trim() || 'Masked Aadhaar';
-    appendObj('Documents', { docId: 'DOC-' + personId, personId, familyId: p.familyId, docType, frontFileId, backFileId, consentGiven: !!p.consentGiven, status: approveNow ? 'APPROVED' : 'PENDING', rejectionReason: '', verifiedBy: approveNow ? session.adminId : '', updatedAt: now });
-    docSaved = true;
-  } else if (approveNow) {
-    appendObj('Documents', { docId: 'DOC-' + personId, personId, familyId: p.familyId, docType: 'Approved by Admin / Teacher', frontFileId: 'ADMIN_APPROVED', backFileId: '', consentGiven: true, status: 'APPROVED', rejectionReason: '', verifiedBy: session.adminId, updatedAt: now });
-  }
-  const qr = approveNow ? createQrRecord(person) : null;
-  auditLog(session.fullName, session.role, 'MEMBER_ADDED', personId, `Added ${p.fullName} (${p.relationship}) to ${p.familyId}${qr ? ' [Approved + QR]' : ' [Pending]'}`);
-  return { ok: true, person, qr, docSaved };
-}
-
-function handleUpdateMember(session, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId); if (!person) throw new Error('Member not found.');
-  assertFamilyOwner(session, person.familyId);
-  person.fullName = p.fullName; if (person.relationship !== 'Student') person.relationship = p.relationship;
-  person.gender = p.gender; person.phone = p.phone || '';
-  if (p.photoBase64) person.photoFileId = saveBase64ToDrive(p.photoBase64, `${person.personId}_photo.jpg`);
-  updateRowObj('Persons', person._row, person);
-  let docSaved = false;
-  if (p.docFrontBase64) {
-    const frontFileId = saveBase64ToDrive(p.docFrontBase64, `${person.personId}_doc_front.jpg`);
-    const backFileId = p.docBackBase64 ? saveBase64ToDrive(p.docBackBase64, `${person.personId}_doc_back.jpg`) : '';
-    const docType = String(p.docType || 'Masked Aadhaar').trim() || 'Masked Aadhaar';
-    const existing = readRows('Documents').find(d => d.personId === person.personId);
-    if (existing) { trashDriveFile(existing.frontFileId); trashDriveFile(existing.backFileId); }
-    const rec = { docId: 'DOC-' + person.personId, personId: person.personId, familyId: person.familyId, docType, frontFileId, backFileId, consentGiven: !!p.consentGiven, status: 'PENDING', rejectionReason: '', verifiedBy: '', updatedAt: new Date().toISOString() };
-    if (existing) updateRowObj('Documents', existing._row, rec); else appendObj('Documents', rec);
-    docSaved = true;
-  }
-  auditLog(session.fullName, session.role, 'MEMBER_UPDATED', person.personId, `Updated ${person.fullName}`);
-  return { ok: true, docSaved };
-}
-
-function handleRemoveMember(session, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId); if (!person) throw new Error('Member not found.');
-  assertFamilyOwner(session, person.familyId);
-  if (person.relationship === 'Student') throw new Error('Cannot remove primary student. Use Delete Family instead.');
-  deleteRowIndex('Persons', person._row); trashDriveFile(person.photoFileId);
-  deleteMatchingRows('Entry_Logs', e => e.personId === p.personId);
-  deleteMatchingRows('Documents', d => d.personId === p.personId).forEach(d => { trashDriveFile(d.frontFileId); trashDriveFile(d.backFileId); });
-  readRows('QR_Codes').filter(q => q.personId === p.personId && q.status === 'ACTIVE').forEach(q => { q.status = 'REVOKED'; q.revokeReason = 'Member removed'; q.revokedAt = new Date().toISOString(); updateRowObj('QR_Codes', q._row, q); });
-  auditLog(session.fullName, session.role, 'MEMBER_REMOVED', p.personId, `Removed from ${person.familyId}`);
-  return { ok: true };
-}
-
-function handleUploadDocument(session, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId); if (!person) throw new Error('Person not found.');
-  assertFamilyOwner(session, person.familyId);
-  const frontFileId = saveBase64ToDrive(p.frontBase64, `${person.personId}_doc_front.jpg`), backFileId = p.backBase64 ? saveBase64ToDrive(p.backBase64, `${person.personId}_doc_back.jpg`) : '';
-  const existing = readRows('Documents').find(d => d.personId === p.personId);
-  const rec = { docId: 'DOC-' + p.personId, personId: p.personId, familyId: person.familyId, docType: p.docType, frontFileId, backFileId, consentGiven: !!p.consentGiven, status: 'PENDING', rejectionReason: '', verifiedBy: '', updatedAt: new Date().toISOString() };
-  if (existing) updateRowObj('Documents', existing._row, rec); else appendObj('Documents', rec);
-  auditLog(session.fullName, session.role, 'DOCUMENT_UPLOADED', p.personId, p.docType);
-  return { ok: true };
-}
-
-function handleVerifyDocument(session, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId); if (!person) throw new Error('Person not found.');
-  assertFamilyOwner(session, person.familyId);
-  let doc = readRows('Documents').find(d => d.personId === p.personId);
-  if (!doc && p.decision !== 'APPROVED') throw new Error('Document not found.');
-  const now = new Date().toISOString();
-  if (doc) {
-    doc.status = p.decision; doc.rejectionReason = p.decision === 'REJECTED' ? (p.rejectionReason || '') : ''; doc.verifiedBy = session.adminId; doc.updatedAt = now;
-    updateRowObj('Documents', doc._row, doc);
-  } else {
-    doc = { docId: 'DOC-' + p.personId, personId: p.personId, familyId: person.familyId, docType: 'Approved by Admin / Teacher', frontFileId: 'ADMIN_APPROVED', backFileId: '', consentGiven: true, status: 'APPROVED', rejectionReason: '', verifiedBy: session.adminId, updatedAt: now };
-    appendObj('Documents', doc);
-  }
-  let qr = null, autoGenerated = false;
-  if (p.decision === 'APPROVED') {
-    const existingQr = readRows('QR_Codes').find(q => q.personId === p.personId && q.status === 'ACTIVE');
-    if (existingQr) { qr = existingQr; }
-    else { qr = createQrRecord(person); autoGenerated = true; auditLog(session.fullName, session.role, 'QR_AUTO_GENERATED', qr.passCode, `Auto-generated after ${session.role} approval for ${person.fullName}`); }
-  } else if (p.decision === 'REJECTED') {
-    readRows('QR_Codes').filter(q => q.personId === p.personId && q.status === 'ACTIVE').forEach(q => { q.status = 'REVOKED'; q.revokeReason = 'ID rejected: ' + (doc.rejectionReason || 'Rejected'); q.revokedAt = now; updateRowObj('QR_Codes', q._row, q); });
-  }
-  auditLog(session.fullName, session.role, 'DOCUMENT_' + p.decision, p.personId, doc.rejectionReason || (autoGenerated ? `Approved & auto-generated ${qr.passCode}` : 'Approved'));
-  return { ok: true, qr, autoGenerated };
-}
-
-function handleRevokeQR(session, p) {
-  const qr = readRows('QR_Codes').find(q => q.qrId === p.qrId); if (!qr) throw new Error('QR not found.');
-  assertFamilyOwner(session, qr.familyId);
-  qr.status = 'REVOKED'; qr.revokeReason = p.reason || 'Revoked'; qr.revokedAt = new Date().toISOString();
-  updateRowObj('QR_Codes', qr._row, qr);
-  auditLog(session.fullName, session.role, 'QR_REVOKED', qr.passCode, qr.revokeReason);
-  return { ok: true };
-}
-
-function handleReplaceQR(session, p) {
-  const person = readRows('Persons').find(x => x.personId === p.personId); if (!person) throw new Error('Person not found.');
-  assertFamilyOwner(session, person.familyId);
-  const now = new Date().toISOString();
-  const doc = readRows('Documents').find(d => d.personId === p.personId);
-  if (doc && doc.status !== 'APPROVED') { doc.status = 'APPROVED'; doc.rejectionReason = ''; doc.verifiedBy = session.adminId; doc.updatedAt = now; updateRowObj('Documents', doc._row, doc); }
-  else if (!doc) { appendObj('Documents', { docId: 'DOC-' + p.personId, personId: p.personId, familyId: person.familyId, docType: 'Approved by Admin / Teacher', frontFileId: 'ADMIN_APPROVED', backFileId: '', consentGiven: true, status: 'APPROVED', rejectionReason: '', verifiedBy: session.adminId, updatedAt: now }); }
-  readRows('QR_Codes').filter(q => q.personId === p.personId && q.status === 'ACTIVE').forEach(q => { q.status = 'REVOKED'; q.revokeReason = 'Replaced'; q.revokedAt = now; updateRowObj('QR_Codes', q._row, q); });
-  const newQr = createQrRecord(person);
-  auditLog(session.fullName, session.role, 'QR_REPLACED', p.personId, `Approved & issued ${newQr.passCode}`);
-  return { ok: true, qr: newQr };
-}
-
-function handleBulkGenerateQRs(session) {
-  let persons = readRows('Persons');
-  if (session.role === 'TEACHER') {
-    const allowedFamIds = new Set(readRows('Students').filter(s => doesTeacherMatchStudent(session, s)).map(s => s.familyId));
-    persons = persons.filter(p => allowedFamIds.has(p.familyId));
-  }
-  const approvedSet = new Set(readRows('Documents').filter(d => d.status === 'APPROVED').map(d => d.personId));
-  const activeSet = new Set(readRows('QR_Codes').filter(q => q.status === 'ACTIVE').map(q => q.personId));
-  const newQrs = [];
-  persons.forEach(p => { if (approvedSet.has(p.personId) && !activeSet.has(p.personId)) newQrs.push(buildQrObject(p)); });
-  if (newQrs.length > 0) {
-    appendRowsBatch('QR_Codes', newQrs);
-    auditLog(session.fullName, session.role, 'BULK_QR_GENERATED', 'SYSTEM', `Generated ${newQrs.length} QR(s) for approved persons`);
-  }
-  return { ok: true, count: newQrs.length };
-}
-
-function buildFamilyContext(familyId) {
-  const members = readRows('Persons').filter(p => p.familyId === familyId), docs = Object.fromEntries(readRows('Documents').filter(d => d.familyId === familyId).map(d => [d.personId, d])), entries = Object.fromEntries(readRows('Entry_Logs').filter(e => e.familyId === familyId).map(e => [e.personId, e])), qrMap = {};
-  readRows('QR_Codes').filter(q => q.familyId === familyId).forEach(q => { if (!qrMap[q.personId] || q.status === 'ACTIVE') qrMap[q.personId] = q; });
-  return members.map(m => ({ person: m, docStatus: docs[m.personId] ? docs[m.personId].status : 'NOT_UPLOADED', passCode: qrMap[m.personId] ? qrMap[m.personId].passCode : '-', entry: entries[m.personId] || null }));
-}
-
-function handleLookupQR(session, p) {
-  const rawInput = String(p.rawInput || '').trim(), source = p.source || 'MANUAL', qrs = readRows('QR_Codes'); let matchedQR = null;
-  if (source === 'CAMERA') { const parts = rawInput.split('|'); if (parts.length === 4 && parts[0] === 'EVT27') { const cand = qrs.find(q => q.payload === rawInput); if (cand && computeQrSig(cand.personId, cand.passCode, cand.token) === parts[3]) matchedQR = cand; } }
-  else { if (rawInput.startsWith('EVT27|')) { const parts = rawInput.split('|'); if (parts.length === 4) { const cand = qrs.find(q => q.payload === rawInput); if (cand && computeQrSig(cand.personId, cand.passCode, cand.token) === parts[3]) matchedQR = cand; } } else matchedQR = qrs.find(q => String(q.passCode).toUpperCase() === rawInput.toUpperCase()); }
-  if (!matchedQR) { auditLog(session.fullName, session.role, 'THIRD_PARTY_OR_INVALID_QR', source, `Rejected: ${rawInput.slice(0, 60)}`); return { ok: true, state: 'INVALID', scannedRaw: rawInput.slice(0, 80) }; }
-  const person = readRows('Persons').find(x => x.personId === matchedQR.personId), student = readRows('Students').find(s => s.familyId === matchedQR.familyId), doc = readRows('Documents').find(d => d.personId === matchedQR.personId) || null, existingEntry = readRows('Entry_Logs').find(e => e.personId === matchedQR.personId) || null, familyContext = buildFamilyContext(matchedQR.familyId), settings = getEventSettings();
-  if (matchedQR.status !== 'ACTIVE') return { ok: true, state: 'REVOKED', qr: matchedQR, person, student, doc, existingEntry, familyContext, settings };
-  if (!person) return { ok: true, state: 'INVALID', scannedRaw: rawInput };
-  if (existingEntry) return { ok: true, state: 'DUPLICATE', qr: matchedQR, person, student, doc, existingEntry, familyContext, settings };
-  return { ok: true, state: 'AWAITING_DECISION', qr: matchedQR, person, student, doc, existingEntry: null, familyContext, settings };
-}
-
-function handleConfirmEntry(session, p) {
-  const matchedQR = readRows('QR_Codes').find(q => q.qrId === p.qrId); if (!matchedQR || matchedQR.status !== 'ACTIVE') throw new Error('QR is invalid or revoked.');
-  const person = readRows('Persons').find(x => x.personId === matchedQR.personId); if (!person) throw new Error('Person not found.');
-  if (p.approveIdToo) {
-    const existingDoc = readRows('Documents').find(d => d.personId === person.personId);
-    if (existingDoc) { existingDoc.status = 'APPROVED'; existingDoc.rejectionReason = ''; existingDoc.verifiedBy = session.adminId; existingDoc.updatedAt = new Date().toISOString(); updateRowObj('Documents', existingDoc._row, existingDoc); }
-    else appendObj('Documents', { docId: 'DOC-' + person.personId, personId: person.personId, familyId: person.familyId, docType: 'Physical Masked ID Verified at Gate', frontFileId: 'PHYSICAL_GATE_VERIFIED', backFileId: '', consentGiven: true, status: 'APPROVED', rejectionReason: '', verifiedBy: session.adminId, updatedAt: new Date().toISOString() });
-    auditLog(session.fullName, session.role, 'GATE_ID_APPROVED', person.personId, 'Approved at gate');
-  }
-  const dup = readRows('Entry_Logs').find(e => e.personId === person.personId);
-  if (dup) return { ok: true, state: 'DUPLICATE', existingEntry: dup, familyContext: buildFamilyContext(person.familyId) };
-  const now = new Date(), entryRecord = { logId: 'ENT-' + person.personId + '-' + Date.now(), personId: person.personId, familyId: person.familyId, qrId: matchedQR.qrId, passCode: matchedQR.passCode, entryDate: formatDateIST(now), entryTime: formatTimeIST(now), timestamp: now.toISOString(), scannerAdminId: session.adminId, scannerName: session.fullName };
-  appendObj('Entry_Logs', entryRecord);
-  auditLog(session.fullName, session.role, 'GATE_ENTRY_CONFIRMED', matchedQR.passCode, `${person.fullName} (${person.familyId})`);
-  return { ok: true, state: 'CONFIRMED', entryRecord, familyContext: buildFamilyContext(person.familyId) };
-}
-
-function handleRejectEntry(session, p) {
-  const matchedQR = readRows('QR_Codes').find(q => q.qrId === p.qrId); if (!matchedQR) throw new Error('QR not found.');
-  const person = readRows('Persons').find(x => x.personId === matchedQR.personId), reason = String(p.reason || '').trim() || 'Rejected at entrance gate';
-  if (person) {
-    const existingDoc = readRows('Documents').find(d => d.personId === person.personId);
-    if (existingDoc) { existingDoc.status = 'REJECTED'; existingDoc.rejectionReason = reason; existingDoc.verifiedBy = session.adminId; existingDoc.updatedAt = new Date().toISOString(); updateRowObj('Documents', existingDoc._row, existingDoc); }
-    else appendObj('Documents', { docId: 'DOC-' + person.personId, personId: person.personId, familyId: person.familyId, docType: 'Gate Verification Rejected', frontFileId: 'PHYSICAL_GATE_REJECTED', backFileId: '', consentGiven: true, status: 'REJECTED', rejectionReason: reason, verifiedBy: session.adminId, updatedAt: new Date().toISOString() });
-  }
-  auditLog(session.fullName, session.role, 'GATE_ENTRY_REJECTED', matchedQR.passCode, `${person ? person.fullName : ''}: ${reason}`);
-  return { ok: true, familyContext: buildFamilyContext(matchedQR.familyId) };
-}
-
-function handleResetEntry(session, p) {
-  if (p.scope === 'PERSON') {
-    const person = readRows('Persons').find(x => x.personId === p.personId); if (!person) throw new Error('Person not found.');
-    if (session.role === 'TEACHER') assertFamilyOwner(session, person.familyId);
-    deleteMatchingRows('Entry_Logs', e => e.personId === p.personId);
-    const doc = readRows('Documents').find(d => d.personId === p.personId);
-    if (doc) { if (doc.frontFileId === 'PHYSICAL_GATE_VERIFIED' || doc.frontFileId === 'PHYSICAL_GATE_REJECTED' || doc.frontFileId === 'ADMIN_APPROVED') deleteRowIndex('Documents', doc._row); else { doc.status = 'PENDING'; doc.rejectionReason = ''; doc.verifiedBy = ''; doc.updatedAt = new Date().toISOString(); updateRowObj('Documents', doc._row, doc); } }
-    auditLog(session.fullName, session.role, 'ENTRY_RESET_PERSON', p.personId, `Reset entry & ID status for ${person.fullName}`);
-  } else if (p.scope === 'FAMILY') {
-    assertFamilyOwner(session, p.familyId); deleteMatchingRows('Entry_Logs', e => e.familyId === p.familyId);
-    auditLog(session.fullName, session.role, 'ENTRY_RESET_FAMILY', p.familyId, 'Reset family entries');
-  } else if (p.scope === 'ALL') {
-    if (session.role !== 'SUPER_ADMIN') throw new Error('Only Super Admin can reset all entries.');
-    const sh = getSheet('Entry_Logs'); if (sh.getLastRow() > 1) sh.deleteRows(2, sh.getLastRow() - 1); delete _reqCache['Entry_Logs'];
-    auditLog(session.fullName, session.role, 'ENTRY_RESET_ALL', 'ALL', 'Cleared all entries');
-  }
-  return { ok: true };
-}
-
-function handleGetAuditLogs(session) {
-  if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-  return { ok: true, logs: readRows('Audit_Logs').sort((a, b) => String(b.timestamp).localeCompare(String(a.timestamp))).slice(0, 300) };
-}
-
-function handleSaveSettings(session, p) {
-  if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-  const existing = readRows('Settings').find(r => r.key === 'event_config'), cfg = { key: 'event_config', schoolName: p.schoolName, eventDate: p.eventDate, venue: p.venue, strictDocCheck: !!p.strictDocCheck, allowGateApprove: !!p.allowGateApprove };
-  if (existing) updateRowObj('Settings', existing._row, cfg); else appendObj('Settings', cfg);
-  CacheService.getScriptCache().remove('SETTINGS_CACHE');
-  auditLog(session.fullName, session.role, 'SETTINGS_UPDATED', 'event_config', `StrictDoc=${cfg.strictDocCheck}`);
-  return { ok: true, settings: cfg };
-}
-
-function handleCreateAdmin(session, p) {
-  if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-  const email = String(p.email || '').trim().toLowerCase();
-  if (readRows('Admins').some(a => String(a.email).trim().toLowerCase() === email)) throw new Error('Email already exists.');
-  const adminId = nextSequence('ADMIN', 'ADM-', 3);
-  appendObj('Admins', { adminId, fullName: p.fullName, email, passwordHash: sha256Hex(HASH_SALT + ':' + p.password), role: p.role, department: p.department || 'ALL', assignedStandard: p.assignedStandard || 'ALL', assignedClass: String(p.assignedClass || 'ALL').trim().toUpperCase() || 'ALL', isActive: true, createdAt: new Date().toISOString() });
-  invalidateAdminCache();
-  auditLog(session.fullName, session.role, 'STAFF_CREATED', email, `Role: ${p.role}, Dept: ${p.department}, Class: ${p.assignedClass || 'ALL'}`);
-  return { ok: true };
-}
-
-function handleUpdateAdmin(session, p) {
-  if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-  const a = readRows('Admins').find(x => x.adminId === p.adminId); if (!a) throw new Error('Staff not found.');
-  if (p.fullName) a.fullName = p.fullName;
-  if (p.role && a.adminId !== session.adminId) a.role = p.role;
-  if (p.department) a.department = p.department;
-  if (p.assignedStandard !== undefined) a.assignedStandard = p.assignedStandard || 'ALL';
-  if (p.assignedClass !== undefined) a.assignedClass = String(p.assignedClass || 'ALL').trim().toUpperCase() || 'ALL';
-  if (p.isActive !== undefined && a.adminId !== session.adminId) a.isActive = !!p.isActive;
-  if (p.newPassword) a.passwordHash = sha256Hex(HASH_SALT + ':' + p.newPassword);
-  updateRowObj('Admins', a._row, a); invalidateAdminCache();
-  auditLog(session.fullName, session.role, 'STAFF_UPDATED', a.email, `Role=${a.role}, Dept=${a.department}`);
-  return { ok: true };
-}
-
-function handleDeleteAdmin(session, p) {
-  if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-  if (p.adminId === session.adminId) throw new Error('You cannot delete your own active Super Admin account.');
-  const a = readRows('Admins').find(x => x.adminId === p.adminId); if (!a) throw new Error('Staff account not found.');
-  deleteRowIndex('Admins', a._row); invalidateAdminCache();
-  auditLog(session.fullName, session.role, 'STAFF_DELETED', a.email, `Deleted staff/teacher account (${a.fullName})`);
-  return { ok: true };
-}
-
-function handleDeleteStudentAccount(session, p) {
-  if (session.role !== 'SUPER_ADMIN') throw new Error('Super Admin only.');
-  const acc = readRows('Student_Accounts').find(a => a.accountId === p.accountId); if (!acc) throw new Error('Student login account not found.');
-  if (p.deleteFamilyToo && acc.familyId) return handleDeleteFamily(session, { familyId: acc.familyId });
-  deleteRowIndex('Student_Accounts', acc._row);
-  auditLog(session.fullName, session.role, 'STUDENT_ACCOUNT_DELETED', acc.email, `Removed login email (${acc.studentId})`);
-  return { ok: true };
-}
-
-function handleAdminResetStudentPass(session, p) {
-  if (!['SUPER_ADMIN', 'TEACHER'].includes(session.role)) throw new Error('Not authorized.');
-  const acc = readRows('Student_Accounts').find(a => a.accountId === p.accountId); if (!acc) throw new Error('Student login account not found.');
-  if (session.role === 'TEACHER') assertFamilyOwner(session, acc.familyId);
-  if (!p.newPassword || String(p.newPassword).length < 6) throw new Error('Password must be at least 6 characters.');
-  acc.passwordHash = sha256Hex(HASH_SALT + ':' + p.newPassword); updateRowObj('Student_Accounts', acc._row, acc);
-  auditLog(session.fullName, session.role, 'ADMIN_RESET_STUDENT_PASS', acc.email, 'Password changed by ' + session.role);
-  return { ok: true };
-}</script>
 <script>
+    /* Connected directly to live Google Sheet Web App (Aadarsh Campus) */
     let APPS_SCRIPT_URL = localStorage.getItem('evt27_gs_url') || 'https://script.google.com/macros/s/AKfycbxwQKkbYsFrZXuF2gt0mZXj579P9G40i47YFxiUuRIqm9A0dpwVK5y0ystUAIFzG3yq7A/exec';
+    function updateBackendBadges() {
+      const ab = document.getElementById('appBackendBadge');
+      if (ab) { ab.textContent = 'Google Sheet'; ab.className = 'badge badge-blue'; }
+    }
     const COLLEGE_DEPTS = ['BCA', 'Msc (IT)', 'B.Ed', 'PTC'];
     const MAX_STUDENT_FAMILY_MEMBERS = 4;
     const ALL_STANDARDS_LIST = ['Nursery','Jr. KG','Sr. KG','Std 1','Std 2','Std 3','Std 4','Std 5','Std 6','Std 7','Std 8','Std 9','Std 10','Std 11','Std 12','Sem 1','Sem 2','Sem 3','Sem 4','Sem 5','Sem 6','FY (Year 1)','SY (Year 2)','TY (Year 3)','Year 4'];
@@ -1966,7 +1493,7 @@ function handleAdminResetStudentPass(session, p) {
     let currentAdmin = null, currentStudentAccount = null, cachedSettings = null, cachedData = null, studentCachedData = null;
     let lastDataSyncTs = 0, lastStudentSyncTs = 0;
     let _inflightStaffSync = null, _inflightStudentSync = null;
-    let publicTeachers = [], backendNeedsUpdate = false;
+    let publicTeachers = [];
     let activeTab = 'dashboard', activeStudentTab = 'profile', html5QrInstance = null, isScannerRunning = false, lastLookupInput = '';
     const imageCache = {};
     const qrDataUrlCache = new Map();
@@ -1991,44 +1518,39 @@ function handleAdminResetStudentPass(session, p) {
 
     function isUrlConfigured() { return APPS_SCRIPT_URL && !APPS_SCRIPT_URL.includes('YOUR_GOOGLE_APPS_SCRIPT_URL') && APPS_SCRIPT_URL.startsWith('https://'); }
     function updateLoginUrlStatus() {
+      updateBackendBadges();
+      const sUrlEl = document.getElementById('settingsSheetUrl');
+      if (sUrlEl) sUrlEl.value = APPS_SCRIPT_URL;
       const el = document.getElementById('loginSheetStatus'), box = document.getElementById('configWarningBox');
       if (!el) return;
       if (!isUrlConfigured()) {
-        el.className = 'badge badge-amber'; el.textContent = 'URL Not Set';
-        box.innerHTML = '<strong>Google Sheet URL Required:</strong> Please configure <code>APPS_SCRIPT_URL</code> inside <code>index.html</code>.';
-        box.classList.remove('hidden');
-      } else if (backendNeedsUpdate) {
-        el.className = 'badge badge-amber'; el.textContent = 'Update Code.gs';
-        box.innerHTML = '<strong>Apps Script Update Required:</strong> Your Google Sheet Web App is running an older <code>Code.gs</code>. Sign in under <strong>Staff / Admin Login</strong> as Super Admin &rarr; <strong>Settings & Staff</strong> &rarr; <strong>Copy Code.gs</strong> &rarr; paste in Google Apps Script &rarr; Deploy a <strong>New Version</strong>.';
+        el.className = 'badge badge-amber'; el.textContent = 'Sheet URL Missing';
+        box.innerHTML = '<strong>Google Sheet URL Required:</strong> Please configure <code>APPS_SCRIPT_URL</code> in Settings.';
         box.classList.remove('hidden');
       } else {
-        el.className = 'badge badge-green'; el.textContent = 'Google Sheet Connected';
+        el.className = 'badge badge-green'; el.textContent = 'Sheet Connected';
         box.classList.add('hidden');
       }
     }
 
     async function loadPublicSettingsAndTeachers() {
-      if (!isUrlConfigured()) return;
+      if (!isUrlConfigured()) { updateLoginUrlStatus(); return; }
       try {
         const pub = await fetch(APPS_SCRIPT_URL, {
           method: 'POST', redirect: 'follow', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify({ action: 'getPublicSettings' })
         }).then(r => r.json());
-        if (pub.ok) {
-          backendNeedsUpdate = false;
+        if (pub && pub.ok) {
           if (pub.settings) {
             cachedSettings = pub.settings;
             const ssEl = document.getElementById('selfSchool');
-            if (ssEl && (!ssEl.value || ssEl.value === "St. Xavier's Model High School" || ssEl.value === "Adarsh Educational Campus")) ssEl.value = pub.settings.schoolName || "Adarsh Educational Campus";
+            if (ssEl && (!ssEl.value || ssEl.value === 'Adarsh Educational Campus')) ssEl.value = pub.settings.schoolName || 'Aadarsh Campus';
           }
-          if (Array.isArray(pub.teachers)) {
-            publicTeachers = pub.teachers;
-            refreshSelfTeacherDropdown();
-          }
-        } else if (String(pub.error || '').includes('Session expired') || String(pub.error || '').includes('Unknown action')) {
-          backendNeedsUpdate = true;
+          if (Array.isArray(pub.teachers)) { publicTeachers = pub.teachers; refreshSelfTeacherDropdown(); }
         }
-      } catch (_) {}
+      } catch (err) {
+        console.warn('Google Sheet public settings warning:', err.message);
+      }
       updateLoginUrlStatus();
     }
 
@@ -2103,7 +1625,7 @@ function handleAdminResetStudentPass(session, p) {
 
     /* -------------------- API Clients -------------------- */
     async function api(action, payload = {}, silent = false) {
-      if (!isUrlConfigured()) throw new Error('Google Apps Script URL is not configured.');
+      if (!isUrlConfigured()) throw new Error('Google Sheet URL is not configured.');
       if (!silent) showLoading('Syncing with Google Sheets...');
       try {
         const bodyObj = { action, payload };
@@ -2111,7 +1633,11 @@ function handleAdminResetStudentPass(session, p) {
         const res = await fetch(APPS_SCRIPT_URL, { method:'POST', redirect:'follow', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(bodyObj) });
         const data = await res.json();
         if (!data.ok) {
-          if (String(data.error || '').includes('Session expired')) { sessionToken = ''; sessionStorage.removeItem('evt27_gs_token'); document.getElementById('appView').classList.add('hidden'); document.getElementById('loginView').classList.remove('hidden'); }
+          if (String(data.error || '').includes('Session expired')) {
+            sessionToken = ''; sessionStorage.removeItem('evt27_gs_token');
+            document.getElementById('appView').classList.add('hidden');
+            document.getElementById('loginView').classList.remove('hidden');
+          }
           throw new Error(data.error || 'Server error');
         }
         return data;
@@ -2119,7 +1645,7 @@ function handleAdminResetStudentPass(session, p) {
     }
 
     async function studentApi(action, payload = {}, silent = false) {
-      if (!isUrlConfigured()) throw new Error('Google Apps Script URL is not configured.');
+      if (!isUrlConfigured()) throw new Error('Google Sheet URL is not configured.');
       if (!silent) showLoading('Syncing Student Portal...');
       try {
         const bodyObj = { action, payload };
@@ -2127,10 +1653,6 @@ function handleAdminResetStudentPass(session, p) {
         const res = await fetch(APPS_SCRIPT_URL, { method:'POST', redirect:'follow', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(bodyObj) });
         const data = await res.json();
         if (!data.ok) {
-          if (String(data.error || '').includes('Session expired') && ['studentLogin', 'studentSignup', 'studentResetPassword'].includes(action)) {
-            backendNeedsUpdate = true; updateLoginUrlStatus();
-            throw new Error('Your Google Apps Script backend needs updating! Sign in as Super Admin -> Settings & Staff -> Copy Code.gs and deploy a New Version.');
-          }
           if (String(data.error || '').includes('Student session expired')) {
             studentToken = ''; sessionStorage.removeItem('evt27_stu_token');
             document.getElementById('studentPortalView').classList.add('hidden');
@@ -2174,7 +1696,17 @@ function handleAdminResetStudentPass(session, p) {
     function escapeHtml(str) { if (str === null || str === undefined) return ''; return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
     function showLoading(msg = 'Syncing...') { document.getElementById('loadingText').textContent = msg; document.getElementById('loadingOverlay').classList.remove('hidden'); }
     function hideLoading() { document.getElementById('loadingOverlay').classList.add('hidden'); }
-    function toast(message, type = 'success') { const c = document.getElementById('toastContainer'), el = document.createElement('div'); el.className = `toast toast-${type}`; el.textContent = message; c.appendChild(el); setTimeout(() => el.remove(), 4500); }
+    function toast(message, type = 'success') {
+      const c = document.getElementById('toastContainer'), el = document.createElement('div');
+      const icon = type === 'success' ? '✓' : type === 'error' ? '✕' : '!';
+      el.className = `toast toast-${type}`;
+      el.innerHTML = `<div class="toast-inner"><span class="toast-icon">${icon}</span><span class="toast-msg">${escapeHtml(message)}</span></div><div class="toast-progress"></div>`;
+      c.appendChild(el);
+      setTimeout(() => {
+        el.classList.add('toast-leaving');
+        setTimeout(() => el.remove(), 320);
+      }, 4200);
+    }
     function playBeep(type) {
       try { const ctx = new (window.AudioContext || window.webkitAudioContext)(), osc = ctx.createOscillator(), g = ctx.createGain(); osc.connect(g); g.connect(ctx.destination); osc.frequency.value = type==='green'?880:type==='yellow'?540:type==='blue'?660:240; osc.type = type==='red'?'sawtooth':'sine'; g.gain.setValueAtTime(0.12, ctx.currentTime); osc.start(); osc.stop(ctx.currentTime + (type==='red'?0.32:0.16)); } catch (_) {}
     }
@@ -2202,13 +1734,33 @@ function handleAdminResetStudentPass(session, p) {
       });
     }
     function isTeacherScoped() { return currentAdmin && currentAdmin.role === 'TEACHER'; }
+    function isSuperAdmin() { return currentAdmin && currentAdmin.role === 'SUPER_ADMIN'; }
+    let lastScannedInfo = null;
+    function animateStatNumbers(containerId) {
+      const root = document.getElementById(containerId); if (!root) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.querySelectorAll('.stat-value').forEach(el => {
+        const raw = (el.textContent || '').trim();
+        const target = parseInt(raw, 10);
+        if (isNaN(target) || String(target) !== raw || target <= 0) return;
+        const start = performance.now(), duration = 560;
+        const step = now => {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(target * eased);
+          if (t < 1) requestAnimationFrame(step); else el.textContent = target;
+        };
+        el.textContent = '0';
+        requestAnimationFrame(step);
+      });
+    }
 
     /* ============================================================================
        STUDENT AUTH, FORGOT PASSWORD & PORTAL
        ============================================================================ */
     document.getElementById('studentLoginForm').addEventListener('submit', async e => {
       e.preventDefault();
-      if (!isUrlConfigured()) return toast('Google Apps Script URL is not set.', 'error');
+      if (!isUrlConfigured()) { return toast('Google Sheet URL is not configured.', 'error'); }
       try {
         const res = await studentApi('studentLogin', { email: document.getElementById('stuLoginEmail').value.trim(), password: document.getElementById('stuLoginPassword').value });
         studentToken = res.sessionToken; sessionStorage.setItem('evt27_stu_token', studentToken);
@@ -2231,7 +1783,7 @@ function handleAdminResetStudentPass(session, p) {
 
     document.getElementById('studentSignupForm').addEventListener('submit', async e => {
       e.preventDefault();
-      if (!isUrlConfigured()) return toast('Google Apps Script URL is not set.', 'error');
+      if (!isUrlConfigured()) { return toast('Google Sheet URL is not configured.', 'error'); }
       const pw = document.getElementById('selfPassword').value, pwc = document.getElementById('selfPasswordConfirm').value;
       if (pw !== pwc) return toast('Passwords do not match!', 'error');
       try {
@@ -2415,11 +1967,17 @@ function handleAdminResetStudentPass(session, p) {
           </div>
           <div style="font-weight:800;font-size:0.96rem;color:var(--brand-navy);">${escapeHtml(m.fullName)}</div>
           <div style="font-size:0.76rem;color:var(--text-muted);">${escapeHtml(m.relationship)} &bull; ${escapeHtml(docSt)}</div>
-          <div style="font-size:0.73rem;color:${isRej ? '#b91c1c' : 'var(--text-dim)'};">${isRej ? escapeHtml(doc?.rejectionReason || 'Please re-upload Aadhaar in Tab 2.') : 'Auto-generates after Admin / Teacher approval.'}</div>
-          ${isRej ? `<button class="btn btn-secondary btn-sm" style="margin-top:4px;" onclick="switchStudentTab('family')">Re-upload in Tab 2</button>` : ''}
+          <div style="font-size:0.73rem;color:${isRej ? '#b91c1c' : 'var(--text-dim)'};">${isRej ? escapeHtml(doc?.rejectionReason || 'Please upload a clear Aadhaar / ID again.') : 'Auto-generates after Admin / Teacher approval.'}</div>
+          ${isRej || !doc ? `<button class="btn btn-secondary btn-sm" style="margin-top:4px;" onclick="openStudentUploadDocModal('${escapeHtml(m.personId)}')">${isRej ? 'Re-upload ID' : 'Upload Aadhaar / ID'}</button>` : ''}
         </div>`;
       }));
       grid.innerHTML = cards.join('');
+      const ready = persons.some(m => docMap[m.personId]?.status === 'APPROVED' && qrMap[m.personId]?.status === 'ACTIVE');
+      document.getElementById('studentPortalView').classList.toggle('has-qr', ready);
+      document.getElementById('stuTopPdfBtn').classList.toggle('hidden', !ready);
+      const addBtn = document.getElementById('stuBottomAddBtn');
+      addBtn.disabled = persons.length >= 5;
+      addBtn.textContent = addBtn.disabled ? 'Family Full (5/5)' : `+ Add Family Member (${persons.length}/5)`;
       const appQrCnt = persons.filter(m => (docMap[m.personId]?.status === 'APPROVED') && qrMap[m.personId]?.status === 'ACTIVE').length;
       if (badge) {
         badge.className = appQrCnt > 0 ? 'badge badge-green' : 'badge badge-amber';
@@ -2450,6 +2008,11 @@ function handleAdminResetStudentPass(session, p) {
       renderStudentDashboardQrCards(persons, documents, qr_codes);
     }
 
+    function toggleStudentDetails() {
+      const open = document.getElementById('studentPortalView').classList.toggle('show-details');
+      document.getElementById('stuDetailsToggle').textContent = open ? 'Hide Details' : 'Edit Details';
+      if (open) switchStudentTab('family');
+    }
     async function switchStudentTab(tab) {
       if (tab === 'docs') tab = 'family';
       activeStudentTab = tab;
@@ -2767,7 +2330,7 @@ function handleAdminResetStudentPass(session, p) {
        ============================================================================ */
     document.getElementById('loginForm').addEventListener('submit', async e => {
       e.preventDefault();
-      if (!isUrlConfigured()) return toast('Google Apps Script URL is not set.', 'error');
+      if (!isUrlConfigured()) { return toast('Google Sheet URL is not configured.', 'error'); }
       try {
         const res = await api('login', { email: document.getElementById('loginEmail').value.trim(), password: document.getElementById('loginPassword').value });
         sessionToken = res.sessionToken; sessionStorage.setItem('evt27_gs_token', sessionToken);
@@ -2857,11 +2420,19 @@ function handleAdminResetStudentPass(session, p) {
     }
 
     function openModal(title, htmlBody, sizeClass = '') {
-      const d = document.getElementById('modalDialog'); d.className = 'modal ' + sizeClass;
+      const backdrop = document.getElementById('modalBackdrop');
+      const d = document.getElementById('modalDialog');
+      backdrop.classList.remove('modal-closing');
+      d.className = 'modal ' + sizeClass;
       d.innerHTML = `<div class="modal-header"><h3 style="font-size:1.08rem;font-weight:800;">${escapeHtml(title)}</h3><button class="btn btn-secondary btn-sm" onclick="closeModal()">Close</button></div><div>${htmlBody}</div>`;
-      document.getElementById('modalBackdrop').classList.remove('hidden');
+      backdrop.classList.remove('hidden');
     }
-    function closeModal() { document.getElementById('modalBackdrop').classList.add('hidden'); }
+    function closeModal() {
+      const backdrop = document.getElementById('modalBackdrop');
+      if (backdrop.classList.contains('hidden')) return;
+      backdrop.classList.add('modal-closing');
+      setTimeout(() => { backdrop.classList.add('hidden'); backdrop.classList.remove('modal-closing'); }, 200);
+    }
     function openImageZoomModal(title, imgSrc) { openModal(title, `<div style="text-align:center;"><img src="${imgSrc}" style="max-width:100%;max-height:70vh;border-radius:12px;background:#060913;" /></div>`, 'modal-lg'); }
 
     function populateTeacherDropdown(selectEl, admins, students) {
@@ -2891,7 +2462,8 @@ function handleAdminResetStudentPass(session, p) {
         { label:'Active QR Passes', value:actQrs, sub:`${qr_codes.filter(q=>q.status==='REVOKED').length} revoked` },
         { label:'People Entered', value:entCnt, sub:'Confirmed at gate' },
         { label:'Remaining Entries', value:Math.max(0, persons.length - entCnt), sub:'Expected arrivals' }
-      ].map(s => `<div class="stat-card"><div class="stat-label">${escapeHtml(s.label)}</div><div class="stat-value">${s.value}</div><div class="stat-sub">${escapeHtml(s.sub)}</div></div>`).join('');
+      ].map((s, i) => `<div class="stat-card" style="--stagger:${i}"><div class="stat-label">${escapeHtml(s.label)}</div><div class="stat-value">${s.value}</div><div class="stat-sub">${escapeHtml(s.sub)}</div></div>`).join('');
+      animateStatNumbers('dashboardStatsGrid');
 
       const totalP = Math.max(1, persons.length);
       document.getElementById('dashboardProgressCharts').innerHTML = [
@@ -2991,7 +2563,7 @@ function handleAdminResetStudentPass(session, p) {
             <td><span class="badge badge-blue">${r.members.length}</span></td>
             <td><span class="badge ${r.appCnt===r.members.length&&r.members.length>0?'badge-green':'badge-amber'}">${r.appCnt} / ${r.members.length}</span></td>
             <td><span class="badge ${r.entCnt>0?'badge-green':'badge-gray'}">${r.entCnt} / ${r.members.length}</span></td>
-            <td style="display:flex;gap:6px;flex-wrap:wrap;"><button class="btn btn-primary btn-sm" onclick="openFamilyDetailsModal('${escapeHtml(r.f.familyId)}')">View / Manage</button><button class="btn btn-secondary btn-sm" onclick="downloadFamilyPDF('${escapeHtml(r.f.familyId)}')">Family PDF</button><button class="btn btn-danger btn-sm" onclick="deleteFamily('${escapeHtml(r.f.familyId)}', '${escapeHtml(r.stu.fullName||r.f.familyId)}')">Delete</button></td>
+            <td style="display:flex;gap:6px;flex-wrap:wrap;"><button class="btn btn-primary btn-sm" onclick="openFamilyDetailsModal('${escapeHtml(r.f.familyId)}')">View / Manage</button><button class="btn btn-secondary btn-sm" onclick="downloadFamilyPDF('${escapeHtml(r.f.familyId)}')">Family PDF</button>${isSuperAdmin()?`<button class="btn btn-danger btn-sm" onclick="deleteFamily('${escapeHtml(r.f.familyId)}', '${escapeHtml(r.stu.fullName||r.f.familyId)}')">Reject &amp; Delete</button>`:''}</td>
           </tr>`).join('')
         : `<tr><td colspan="${cols}" style="text-align:center;color:var(--text-dim);">No families found.</td></tr>`;
 
@@ -3034,12 +2606,12 @@ function handleAdminResetStudentPass(session, p) {
           <td><span class="badge ${docSt==='APPROVED'?'badge-green':docSt==='PENDING'?'badge-amber':docSt==='REJECTED'?'badge-red':'badge-gray'}">${escapeHtml(docSt)}</span></td>
           <td>${hasApprovedQr ? `<span class="badge badge-purple">${escapeHtml(qr.passCode)} (ACTIVE)</span>` : docSt==='REJECTED' ? `<span class="badge badge-red">REJECTED</span>` : `<span class="badge badge-amber">PENDING</span>`}</td>
           <td>${ent?`<div style="display:flex;gap:5px;align-items:center;"><span class="badge badge-green">Entered (${escapeHtml(formatEntryDateTime(ent))})</span><button class="btn btn-warning btn-sm" onclick="resetPersonEntry('${escapeHtml(m.personId)}','FAMILY')">Reset</button></div>`:'<span class="badge badge-gray">Pending</span>'}</td>
-          <td style="display:flex;gap:5px;flex-wrap:wrap;"><button class="btn btn-secondary btn-sm" onclick="openUploadDocModal('${escapeHtml(m.personId)}','${escapeHtml(familyId)}')">ID Doc</button>${hasApprovedQr?`<button class="btn btn-secondary btn-sm" onclick="downloadSinglePassPDF('${escapeHtml(m.personId)}')">PDF</button>`:`<button class="btn btn-success btn-sm" onclick="approveAndGenerateQR('${escapeHtml(m.personId)}','${escapeHtml(familyId)}')">Approve & Gen QR</button>`}<button class="btn btn-secondary btn-sm" onclick="openEditMemberModal('${escapeHtml(m.personId)}')">Edit</button>${m.relationship!=='Student'?`<button class="btn btn-danger btn-sm" onclick="removeFamilyMember('${escapeHtml(m.personId)}','${escapeHtml(familyId)}')">Remove</button>`:''}</td>
+          <td style="display:flex;gap:5px;flex-wrap:wrap;"><button class="btn btn-secondary btn-sm" onclick="openUploadDocModal('${escapeHtml(m.personId)}','${escapeHtml(familyId)}')">ID Doc</button>${hasApprovedQr?`<button class="btn btn-secondary btn-sm" onclick="downloadSinglePassPDF('${escapeHtml(m.personId)}')">PDF</button>`:`<button class="btn btn-success btn-sm" onclick="approveAndGenerateQR('${escapeHtml(m.personId)}','${escapeHtml(familyId)}')">Approve & Gen QR</button>`}<button class="btn btn-secondary btn-sm" onclick="openEditMemberModal('${escapeHtml(m.personId)}')">Edit</button>${isSuperAdmin()?`<button class="btn btn-danger btn-sm" onclick="rejectAndDelete('${escapeHtml(m.personId)}', null, this, '${escapeHtml(familyId)}')">Reject &amp; Delete</button>`:(m.relationship!=='Student'?`<button class="btn btn-danger btn-sm" onclick="removeFamilyMember('${escapeHtml(m.personId)}','${escapeHtml(familyId)}')">Remove</button>`:'')}</td>
         </tr>`;
       }).join('');
 
       openModal(`Student & Family Details - ${familyId}`, `
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;padding:14px;background:linear-gradient(135deg,#eff6ff,#f5f3ff);border-radius:12px;border:1px solid var(--border);">
+        <div class="theme-soft-panel" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;padding:14px;">
           <div style="display:flex;align-items:center;gap:12px;">
             ${stuPhotoUrl ? `<img src="${stuPhotoUrl}" class="avatar" style="width:54px;height:54px;border-radius:12px;" />` : `<div class="avatar" style="width:54px;height:54px;font-size:1.05rem;">${escapeHtml((stu.fullName||'ST').slice(0,2).toUpperCase())}</div>`}
             <div>
@@ -3212,7 +2784,7 @@ function handleAdminResetStudentPass(session, p) {
             <td>${r.doc&&r.doc.consentGiven?'<span class="badge badge-green">Yes</span>':'<span class="badge badge-gray">No</span>'}</td>
             <td><span class="badge ${r.status==='APPROVED'?'badge-green':r.status==='PENDING'?'badge-amber':r.status==='REJECTED'?'badge-red':'badge-gray'}">${escapeHtml(r.status)}</span>${r.doc?.rejectionReason?`<div style="font-size:0.72rem;color:#b91c1c;">${escapeHtml(r.doc.rejectionReason)}</div>`:''}</td>
             <td style="font-size:0.78rem;color:var(--text-muted);">${r.doc?formatDateDDMMYYYY(r.doc.updatedAt):'-'}</td>
-            <td style="display:flex;gap:6px;flex-wrap:wrap;"><button class="btn btn-secondary btn-sm" onclick="openUploadDocModal('${escapeHtml(r.p.personId)}')">${r.doc?'Re-upload':'Upload ID'}</button>${r.doc?`<button class="btn btn-primary btn-sm" onclick="openVerifyDocModal('${escapeHtml(r.p.personId)}')">Review</button>`:''}${r.status!=='APPROVED'?`<button class="btn btn-success btn-sm" onclick="approveAndGenerateQR('${escapeHtml(r.p.personId)}')">Approve & Gen QR</button>`:''}</td>
+            <td style="display:flex;gap:6px;flex-wrap:wrap;"><button class="btn btn-secondary btn-sm" onclick="openUploadDocModal('${escapeHtml(r.p.personId)}')">${r.doc?'Re-upload':'Upload ID'}</button>${r.doc?`<button class="btn btn-primary btn-sm" onclick="openVerifyDocModal('${escapeHtml(r.p.personId)}')">Review</button>`:''}${r.status!=='APPROVED'?`<button class="btn btn-success btn-sm" onclick="approveAndGenerateQR('${escapeHtml(r.p.personId)}')">Approve & Gen QR</button>`:''}${isSuperAdmin()?`<button class="btn btn-danger btn-sm" onclick="rejectAndDelete('${escapeHtml(r.p.personId)}', null, this)">Reject &amp; Delete</button>`:''}</td>
           </tr>`).join('')
         : `<tr><td colspan="${cols}" style="text-align:center;color:var(--text-dim);">No records found.</td></tr>`;
     }
@@ -3226,8 +2798,8 @@ function handleAdminResetStudentPass(session, p) {
       try {
         const bf = document.getElementById('docBackFile').files[0];
         const [frontBase64, backBase64] = await Promise.all([
-          compressImageToDataUrl(document.getElementById('docFrontFile').files[0], 740, 0.64),
-          bf ? compressImageToDataUrl(bf, 740, 0.64) : ''
+          compressImageToDataUrl(document.getElementById('docFrontFile').files[0], 680, 0.58),
+          bf ? compressImageToDataUrl(bf, 680, 0.58) : ''
         ]);
         await api('uploadDocument', { personId, docType:document.getElementById('docType').value, consentGiven:document.getElementById('docConsent').checked, frontBase64, backBase64 });
         toast('Document uploaded to private Google Drive!', 'success'); cachedData = null; await renderDocuments(true);
@@ -3239,11 +2811,59 @@ function handleAdminResetStudentPass(session, p) {
       showLoading('Fetching private images from Google Drive...');
       try {
         const [fUrl, bUrl] = await Promise.all([fetchPrivateImage(doc.frontFileId, false), fetchPrivateImage(doc.backFileId, false)]);
-        openModal(`Verify Document - ${p.fullName}`, `<div style="margin-bottom:12px;display:flex;justify-content:space-between;"><strong>${escapeHtml(doc.docType)}</strong><span class="badge ${doc.status==='APPROVED'?'badge-green':doc.status==='REJECTED'?'badge-red':'badge-amber'}">${escapeHtml(doc.status)}</span></div><div class="grid-2" style="margin-bottom:14px;"><div><div style="font-size:0.78rem;color:var(--text-muted);">Front</div>${fUrl?`<img src="${fUrl}" class="doc-preview-img" />`:'Unavailable'}</div><div><div style="font-size:0.78rem;color:var(--text-muted);">Back</div>${bUrl?`<img src="${bUrl}" class="doc-preview-img" />`:'<div class="doc-preview-img" style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-dim);">None</div>'}</div></div><div class="form-group"><label>Rejection Reason (if rejecting)</label><input type="text" id="verifyRejectReason" value="${escapeHtml(doc.rejectionReason||'')}" /></div><div style="display:flex;justify-content:flex-end;gap:10px;"><button class="btn btn-secondary" onclick="closeModal()">Close</button><button class="btn btn-danger" onclick="decideDocument('${escapeHtml(personId)}','REJECTED')">Reject</button><button class="btn btn-success" onclick="decideDocument('${escapeHtml(personId)}','APPROVED')">Approve & Auto-Generate QR</button></div>`, 'modal-lg');
+        const adminDeleteNotice = isSuperAdmin()
+          ? `<div class="notice-banner" style="background:#fef2f2;border-color:rgba(185,28,28,0.35);color:#991b1b;margin-bottom:12px;"><strong>Admin Rule:</strong> ${doc.status === 'APPROVED' ? 'This record is already <strong>APPROVED</strong> (e.g., by Teacher). ' : ''}If Admin rejects this record, <strong>${p.relationship === 'Student' ? 'the STUDENT, entire family & login account' : 'this family member\'s data'}</strong> will be permanently <strong>DELETED</strong> (including ID photos & QR pass).</div>`
+          : '';
+        const rejectBtnHtml = isSuperAdmin()
+          ? `<button class="btn btn-danger" onclick="decideDocument('${escapeHtml(personId)}','REJECTED')">Reject &amp; Delete Data</button>`
+          : `<button class="btn btn-danger" onclick="decideDocument('${escapeHtml(personId)}','REJECTED')">Reject</button>`;
+        openModal(`Verify Document - ${p.fullName}`, `${adminDeleteNotice}<div style="margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;"><strong>${escapeHtml(doc.docType)}</strong><span class="badge ${doc.status==='APPROVED'?'badge-green':doc.status==='REJECTED'?'badge-red':'badge-amber'}">${escapeHtml(doc.status)}</span></div><div class="grid-2" style="margin-bottom:14px;"><div><div style="font-size:0.78rem;color:var(--text-muted);">Front</div>${fUrl?`<img src="${fUrl}" class="doc-preview-img" />`:'Unavailable'}</div><div><div style="font-size:0.78rem;color:var(--text-muted);">Back</div>${bUrl?`<img src="${bUrl}" class="doc-preview-img" />`:'<div class="doc-preview-img" style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-dim);">None</div>'}</div></div><div class="form-group"><label>Rejection Reason (if rejecting)</label><input type="text" id="verifyRejectReason" value="${escapeHtml(doc.rejectionReason||'')}" placeholder="Enter reason for rejection..." /></div><div style="display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;"><button class="btn btn-secondary" onclick="closeModal()">Close</button>${rejectBtnHtml}<button class="btn btn-success" onclick="decideDocument('${escapeHtml(personId)}','APPROVED')">Approve & Auto-Generate QR</button></div>`, 'modal-lg');
       } finally { hideLoading(); }
     }
+    async function rejectAndDelete(personId, reasonOverride = null, triggerEl = null, returnToFamily = null) {
+      const data = cachedData || await syncData(false);
+      const person = (data?.persons || []).find(x => x.personId === personId); if (!person) return toast('Record not found.', 'error');
+      const doc = (data?.documents || []).find(d => d.personId === personId);
+      const isStudent = person.relationship === 'Student';
+      const what = isStudent ? 'the STUDENT, the entire family and the login account' : 'this family member';
+      const approvedWarn = doc?.status === 'APPROVED' ? '\n\nNote: This record was ALREADY APPROVED (e.g., by Teacher). Admin rejection overrides approval and deletes the data.' : '';
+      if (!confirm(`Reject & permanently DELETE ${person.fullName}?\n\nThis removes ${what}, along with ID photos, QR passes and entry logs.${approvedWarn}\n\nThis cannot be undone.`)) return;
+      const reason = reasonOverride !== null ? reasonOverride : (prompt('Optional rejection reason (shown in Audit Log):', doc?.rejectionReason || 'Rejected by Admin') || 'Rejected by Admin');
+      try {
+        const rowEl = triggerEl ? triggerEl.closest('tr') : null;
+        if (rowEl) rowEl.classList.add('row-deleting');
+        try {
+          await api('rejectAndDelete', { personId, reason });
+        } catch (delErr) {
+          // Automatic fallback for older deployed Code.gs without rejectAndDelete:
+          // permanently delete via deleteFamily (Student) or removeMember (family member).
+          if (isStudent) await api('deleteFamily', { familyId: person.familyId });
+          else await api('removeMember', { personId });
+        }
+        cachedData = null; clearFastCache('evt27_fast_staff_');
+        if (returnToFamily && !isStudent) {
+          await syncData(true);
+          if (activeTab === 'families') await renderFamilies(false);
+          await openFamilyDetailsModal(returnToFamily);
+        } else {
+          closeModal();
+          await syncData(true);
+          await switchTab(activeTab);
+        }
+        toast(isStudent ? `Rejected & permanently deleted student ${person.fullName} + entire family.` : `Rejected & permanently deleted ${person.fullName}.`, 'warning');
+      } catch (err) {
+        const rowEl = triggerEl ? triggerEl.closest('tr') : null;
+        if (rowEl) rowEl.classList.remove('row-deleting');
+        toast(err.message, 'error');
+      }
+    }
     async function decideDocument(personId, decision) {
-      const reason = document.getElementById('verifyRejectReason').value.trim();
+      const reasonEl = document.getElementById('verifyRejectReason');
+      const reason = reasonEl ? reasonEl.value.trim() : '';
+      // Admin rejection ALWAYS deletes the data immediately (even if a Teacher had approved it, and even without a typed reason).
+      if (decision === 'REJECTED' && isSuperAdmin()) {
+        return await rejectAndDelete(personId, reason || 'Rejected by Admin');
+      }
       if (decision === 'REJECTED' && !reason) return toast('Enter rejection reason.', 'error');
       try {
         const res = await api('verifyDocument', { personId, decision, rejectionReason: reason });
@@ -3334,7 +2954,7 @@ function handleAdminResetStudentPass(session, p) {
               <td><span class="badge ${docSt==='APPROVED'?'badge-green':docSt==='PENDING'?'badge-amber':docSt==='REJECTED'?'badge-red':'badge-gray'}">${escapeHtml(docSt)}</span></td>
               <td>${hasApprovedQr?'<span class="badge badge-green">ACTIVE</span>':r.qr&&r.qr.status==='REVOKED'?'<span class="badge badge-red">REVOKED</span>':'<span class="badge badge-amber">PENDING</span>'}</td>
               <td>${r.entered?`<div style="display:flex;gap:5px;align-items:center;"><span class="badge badge-blue">Entered</span><button class="btn btn-warning btn-sm" onclick="resetPersonEntry('${escapeHtml(r.p.personId)}','PASSES')">Reset</button></div>`:'<span class="badge badge-gray">Pending</span>'}</td>
-              <td style="display:flex;gap:6px;flex-wrap:wrap;">${hasApprovedQr?`<button class="btn btn-secondary btn-sm" onclick="previewQRModal('${escapeHtml(r.p.personId)}')">View QR</button><button class="btn btn-primary btn-sm" onclick="downloadSinglePassPDF('${escapeHtml(r.p.personId)}')">Download PDF</button><button class="btn btn-danger btn-sm" onclick="revokeQR('${escapeHtml(r.qr.qrId)}')">Revoke</button>`:`<button class="btn btn-success btn-sm" onclick="approveAndGenerateQR('${escapeHtml(r.p.personId)}')">Approve & Gen QR</button>`}</td>
+              <td style="display:flex;gap:6px;flex-wrap:wrap;">${hasApprovedQr?`<button class="btn btn-secondary btn-sm" onclick="previewQRModal('${escapeHtml(r.p.personId)}')">View QR</button><button class="btn btn-primary btn-sm" onclick="downloadSinglePassPDF('${escapeHtml(r.p.personId)}')">Download PDF</button><button class="btn ${isSuperAdmin()?'btn-warning':'btn-danger'} btn-sm" onclick="revokeQR('${escapeHtml(r.qr.qrId)}')">Revoke</button>`:`<button class="btn btn-success btn-sm" onclick="approveAndGenerateQR('${escapeHtml(r.p.personId)}')">Approve & Gen QR</button>`}${isSuperAdmin()?`<button class="btn btn-danger btn-sm" onclick="rejectAndDelete('${escapeHtml(r.p.personId)}', null, this)">Reject &amp; Delete</button>`:''}</td>
             </tr>`;
           }).join('')
         : `<tr><td colspan="${cols}" style="text-align:center;color:var(--text-dim);">No passes found.</td></tr>`;
@@ -3632,12 +3252,12 @@ function handleAdminResetStudentPass(session, p) {
       try {
         html5QrInstance = new Html5Qrcode('qr-reader');
         await html5QrInstance.start({ facingMode: 'environment' }, { fps: 10, qrbox: { width: 200, height: 200 } }, txt => lookupQRForGate(txt, 'CAMERA'), () => {});
-        isScannerRunning = true; document.getElementById('startCamBtn').classList.add('hidden'); document.getElementById('stopCamBtn').classList.remove('hidden');
+        isScannerRunning = true; document.getElementById('qrReaderShell')?.classList.add('scanning'); document.getElementById('startCamBtn').classList.add('hidden'); document.getElementById('stopCamBtn').classList.remove('hidden');
       } catch (e) { toast('Camera error: ' + e, 'warning'); }
     }
     async function stopCameraScanner() {
       if (html5QrInstance && isScannerRunning) { try { await html5QrInstance.stop(); } catch (_) {} }
-      isScannerRunning = false; document.getElementById('startCamBtn').classList.remove('hidden'); document.getElementById('stopCamBtn').classList.add('hidden');
+      isScannerRunning = false; document.getElementById('qrReaderShell')?.classList.remove('scanning'); document.getElementById('startCamBtn').classList.remove('hidden'); document.getElementById('stopCamBtn').classList.add('hidden');
     }
     document.getElementById('manualScanForm').addEventListener('submit', e => { e.preventDefault(); const val = document.getElementById('manualQrInput').value.trim(); if (val) lookupQRForGate(val, 'MANUAL', true); });
 
@@ -3647,6 +3267,7 @@ function handleAdminResetStudentPass(session, p) {
       lastScanTime = now; lastLookupInput = rawInput;
       try {
         const res = await api('lookupQR', { rawInput, source });
+        lastScannedInfo = res;
         if (res.state === 'INVALID') { playBeep('red'); return await renderGateView('red', 'INVALID / THIRD-PARTY QR CODE - REJECTED', 'Not an authentic School Event Pass 2027 QR. External QRs are blocked.', res); }
         if (res.state === 'REVOKED') { playBeep('red'); return await renderGateView('red', 'REVOKED QR PASS - ENTRY DENIED', `Reason: ${res.qr.revokeReason || 'Revoked'}`, res); }
         if (res.state === 'DUPLICATE') { playBeep('yellow'); return await renderGateView('yellow', 'ALREADY USED - DUPLICATE ENTRY BLOCKED', `Already confirmed on ${formatEntryDateTime(res.existingEntry)} (Gate: ${res.existingEntry.scannerName}).`, res); }
@@ -3665,8 +3286,25 @@ function handleAdminResetStudentPass(session, p) {
     }
 
     async function rejectGateEntry(qrId, qrPayload) {
-      const reason = prompt('Enter rejection reason:', 'Identity / Aadhaar mismatch'); if (reason === null) return;
+      const snap = (lastScannedInfo && lastScannedInfo.qr && lastScannedInfo.qr.qrId === qrId) ? lastScannedInfo : null;
+      const person = snap?.person || null;
+      const reason = prompt(isSuperAdmin() && person ? `Enter rejection reason (Admin reject will DELETE ${person.relationship === 'Student' ? 'entire family & login account' : person.fullName} even if Teacher approved):` : 'Enter rejection reason:', 'Identity / Aadhaar mismatch');
+      if (reason === null) return;
       try {
+        if (isSuperAdmin() && person) {
+          const what = person.relationship === 'Student' ? 'the STUDENT, entire family & login account' : 'this family member';
+          if (!confirm(`Confirm Admin Reject & DELETE?\n\nRejecting ${person.fullName} will permanently DELETE ${what} (including ID photos & QR passes), even if previously approved by a Teacher.`)) return;
+          try {
+            await api('rejectAndDelete', { personId: person.personId, reason: 'Gate reject: ' + (reason || 'Denied') });
+          } catch (_) {
+            if (person.relationship === 'Student') await api('deleteFamily', { familyId: person.familyId });
+            else await api('removeMember', { personId: person.personId });
+          }
+          cachedData = null; clearFastCache('evt27_fast_staff_'); lastScannedInfo = null;
+          await renderGateView('red', 'ENTRY REJECTED & DATA PERMANENTLY DELETED', `Reason: ${reason || 'Denied'}. Admin rejection removed ${what} from the system (Teacher approval overridden).`, { scannedRaw: `${person.fullName} (${snap?.qr?.passCode || person.personId})`, familyContext: [] });
+          playBeep('red'); toast(`Rejected & permanently deleted ${person.fullName}.`, 'error');
+          return;
+        }
         await api('rejectEntry', { qrId, reason }); cachedData = null;
         const fresh = await api('lookupQR', { rawInput: qrPayload, source: 'MANUAL' }, true); fresh.state = 'REJECTED';
         await renderGateView('red', 'ENTRY REJECTED BY GATE OFFICER', `Reason: ${reason || 'Denied'}. ID marked Rejected and visitor was NOT admitted.`, fresh);
@@ -3696,7 +3334,7 @@ function handleAdminResetStudentPass(session, p) {
       let decisionHtml = '';
       if (info.state === 'AWAITING_DECISION' && p && qr) {
         const needsId = info.settings?.strictDocCheck && docSt !== 'APPROVED';
-        decisionHtml = `<div class="gate-decision-bar">${!needsId?`<button class="btn btn-success" style="flex:1;" onclick="confirmGateEntry('${escapeHtml(qr.qrId)}',false,'${escapeHtml(qr.payload)}')">Confirm & Permit Entry</button>`:canApp?`<button class="btn btn-success" style="flex:1;" onclick="confirmGateEntry('${escapeHtml(qr.qrId)}',true,'${escapeHtml(qr.payload)}')">Verify ID & Confirm Entry</button>`:`<div style="flex:1;color:#92400e;font-size:0.82rem;font-weight:600;">ID must be approved before confirming entry.</div>`}<button class="btn btn-danger" style="flex:1;" onclick="rejectGateEntry('${escapeHtml(qr.qrId)}','${escapeHtml(qr.payload)}')">Reject / Deny Entry</button></div>`;
+        decisionHtml = `<div class="gate-decision-bar">${!needsId?`<button class="btn btn-success" style="flex:1;" onclick="confirmGateEntry('${escapeHtml(qr.qrId)}',false,'${escapeHtml(qr.payload)}')">Confirm & Permit Entry</button>`:canApp?`<button class="btn btn-success" style="flex:1;" onclick="confirmGateEntry('${escapeHtml(qr.qrId)}',true,'${escapeHtml(qr.payload)}')">Verify ID & Confirm Entry</button>`:`<div style="flex:1;color:#92400e;font-size:0.82rem;font-weight:600;">ID must be approved before confirming entry.</div>`}<button class="btn btn-danger" style="flex:1;" onclick="rejectGateEntry('${escapeHtml(qr.qrId)}','${escapeHtml(qr.payload)}')">${isSuperAdmin() ? 'Reject &amp; Delete Data' : 'Reject / Deny Entry'}</button></div>`;
       } else if (info.state === 'DUPLICATE' && p) {
         decisionHtml = `<div class="gate-decision-bar" style="justify-content:space-between;align-items:center;"><span style="font-size:0.82rem;">Entry already logged.</span><button class="btn btn-warning btn-sm" onclick="resetPersonEntry('${escapeHtml(p.personId)}','SCANNER')">Reset This Person's Entry</button></div>`;
       }
@@ -3709,7 +3347,7 @@ function handleAdminResetStudentPass(session, p) {
           ${info.scannedRaw?`<div style="background:#fee2e2;border:1px solid rgba(185,28,28,0.25);padding:10px;border-radius:8px;font-size:0.78rem;color:#991b1b;word-break:break-all;margin-bottom:10px;">Rejected: ${escapeHtml(info.scannedRaw)}</div>`:''}
           ${decisionHtml}
           ${p?`
-            <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:#ffffff;border:1px solid var(--border);padding:14px;border-radius:12px;margin-bottom:12px;">
+            <div class="gate-sub-card" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
               ${photoUrl?`<img src="${photoUrl}" class="avatar" style="width:64px;height:64px;" />`:`<div class="avatar" style="width:64px;height:64px;font-size:1.2rem;">${escapeHtml(p.fullName.slice(0,2).toUpperCase())}</div>`}
               <div style="min-width:0;flex:1 1 180px;">
                 <div style="font-size:1.05rem;font-weight:800;color:var(--brand-navy);">${escapeHtml(p.fullName)}</div>
@@ -3718,16 +3356,16 @@ function handleAdminResetStudentPass(session, p) {
                 <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:7px;"><span class="badge badge-purple">${escapeHtml(qr?.passCode||'')}</span><span class="badge ${docSt==='APPROVED'?'badge-green':docSt==='PENDING'?'badge-amber':'badge-red'}">ID: ${escapeHtml(docSt)}</span></div>
               </div>
             </div>
-            <div style="background:#ffffff;border:1px solid var(--border);padding:12px;border-radius:12px;margin-bottom:12px;">
+            <div class="gate-sub-card">
               <div style="margin-bottom:8px;"><strong style="font-size:0.84rem;color:var(--brand-navy);">Identity Document / Masked Aadhaar (${escapeHtml(doc?doc.docType:'Not Uploaded')})</strong></div>
               ${frontUrl?`<div class="grid-2"><div><div style="font-size:0.72rem;color:var(--text-muted);">Front (Click to Zoom)</div><img src="${frontUrl}" class="scan-doc-thumb" onclick="openImageZoomModal('Front ID','${frontUrl}')" /></div><div><div style="font-size:0.72rem;color:var(--text-muted);">Back</div>${backUrl?`<img src="${backUrl}" class="scan-doc-thumb" onclick="openImageZoomModal('Back ID','${backUrl}')" />`:'<div class="scan-doc-thumb" style="display:flex;align-items:center;justify-content:center;color:var(--text-dim);cursor:default;">No Back Image</div>'}</div></div>`:`<div style="font-size:0.8rem;color:var(--amber);font-weight:600;">No digital Masked Aadhaar uploaded. Inspect physical ID before confirming.</div>`}
             </div>
           `:''}
           ${famList.length?`
-            <div style="background:#ffffff;border:1px solid var(--border);padding:12px;border-radius:12px;">
+            <div class="gate-sub-card" style="margin-bottom:0;">
               <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px;"><strong style="font-size:0.84rem;color:var(--brand-navy);">Family Attendance (${escapeHtml(p.familyId)})</strong><span class="badge badge-blue">${entCnt} / ${famList.length} Entered</span></div>
               <div class="table-wrap"><table style="font-size:0.78rem;"><thead><tr><th>Member</th><th>Relation</th><th>Pass</th><th>ID</th><th>Status</th></tr></thead>
-                <tbody>${famList.map(m=>`<tr style="${m.person.personId===p.personId?'background:#f3e8ff;':''}"><td><strong>${escapeHtml(m.person.fullName)}</strong></td><td>${escapeHtml(m.person.relationship)}</td><td>${escapeHtml(m.passCode)}</td><td>${escapeHtml(m.docStatus)}</td><td>${m.entry?`<span class="badge badge-green">Entered ${escapeHtml(formatEntryDateTime(m.entry))}</span>`:'<span class="badge badge-gray">Not Entered</span>'}</td></tr>`).join('')}</tbody>
+                <tbody>${famList.map(m=>`<tr class="${m.person.personId===p.personId?'qr-row-active':''}"><td><strong>${escapeHtml(m.person.fullName)}</strong></td><td>${escapeHtml(m.person.relationship)}</td><td>${escapeHtml(m.passCode)}</td><td>${escapeHtml(m.docStatus)}</td><td>${m.entry?`<span class="badge badge-green">Entered ${escapeHtml(formatEntryDateTime(m.entry))}</span>`:'<span class="badge badge-gray">Not Entered</span>'}</td></tr>`).join('')}</tbody>
               </table></div>
             </div>
           `:''}
@@ -3807,8 +3445,9 @@ function handleAdminResetStudentPass(session, p) {
         document.getElementById('setStrictDoc').checked = settings.strictDocCheck === true || settings.strictDocCheck === 'TRUE';
         document.getElementById('setAllowGateApprove').checked = settings.allowGateApprove === true || settings.allowGateApprove === 'TRUE';
       }
-      document.getElementById('settingsSheetUrl').value = isUrlConfigured() ? APPS_SCRIPT_URL : '';
-      document.getElementById('appsScriptViewer').textContent = document.getElementById('appsScriptTemplate').textContent.trim();
+      updateBackendBadges();
+      const sUrlEl = document.getElementById('settingsSheetUrl');
+      if (sUrlEl) sUrlEl.value = APPS_SCRIPT_URL;
       document.getElementById('adminsTableBody').innerHTML = (admins||[]).map(a => `<tr>
         <td><strong>${escapeHtml(a.fullName)}</strong></td><td>${escapeHtml(a.email)}</td>
         <td><span class="badge badge-purple">${escapeHtml(a.role)}</span> <span class="badge badge-blue">${escapeHtml(formatTeacherScopeText(a))}</span></td>
@@ -3831,27 +3470,6 @@ function handleAdminResetStudentPass(session, p) {
       if (np.length < 6) return toast('Password must be at least 6 characters.', 'error');
       try { await api('adminResetStudentPass', { accountId, newPassword: np }); toast(`Password updated for ${email}`, 'success'); } catch (e) { toast(e.message, 'error'); }
     }
-
-    async function testSheetUrlConnection() {
-      const testUrl = document.getElementById('settingsSheetUrl').value.trim();
-      if (!testUrl.startsWith('https://')) return toast('Enter a valid https:// Apps Script /exec URL.', 'error');
-      showLoading('Testing Google Sheet connection...');
-      try {
-        const res = await fetch(testUrl, { method:'POST', redirect:'follow', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({ action:'ping' }) }), data = await res.json();
-        if (data.ok) toast('Connection successful! Web App responded properly.', 'success'); else toast('Unexpected response: ' + (data.error || 'Error'), 'error');
-      } catch (err) { toast('Connection failed: ' + err.message, 'error'); } finally { hideLoading(); }
-    }
-
-    document.getElementById('switchSheetForm').addEventListener('submit', async e => {
-      e.preventDefault();
-      const newUrl = document.getElementById('settingsSheetUrl').value.trim();
-      if (!newUrl.startsWith('https://')) return toast('Invalid Web App URL.', 'error');
-      if (!confirm('Switch the app to this new Google Sheet Web App URL? You will be signed out so you can log in to the new sheet.')) return;
-      APPS_SCRIPT_URL = newUrl; localStorage.setItem('evt27_gs_url', newUrl); await logout(); toast('Switched Google Sheet! Please sign in to the new sheet.', 'success');
-    });
-
-    function copyAppsScriptCode() { navigator.clipboard.writeText(document.getElementById('appsScriptTemplate').textContent.trim()); toast('Code.gs copied to clipboard!', 'success'); }
-    function downloadAppsScriptFile() { const code = document.getElementById('appsScriptTemplate').textContent.trim(), url = URL.createObjectURL(new Blob([code], { type:'text/plain;charset=utf-8' })), a = document.createElement('a'); a.href = url; a.download = 'Code.gs'; a.click(); URL.revokeObjectURL(url); toast('Code.gs downloaded.', 'success'); }
 
     document.getElementById('settingsForm').addEventListener('submit', async e => {
       e.preventDefault();
@@ -3971,10 +3589,163 @@ function handleAdminResetStudentPass(session, p) {
     }
 
     async function exportDatabaseBackup() {
-      const data = await syncData(true);
-      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type:'application/json' })), a = document.createElement('a');
-      a.href = url; a.download = `EventPass2027_GoogleSheetSnapshot_${new Date().toISOString().slice(0,10)}.json`; a.click(); URL.revokeObjectURL(url);
+      try {
+        showLoading('Preparing full Google Sheet JSON backup...');
+        const data = await syncData(true);
+        const payload = {
+          exportedAt: new Date().toISOString(),
+          source: 'google_sheets',
+          sheetUrl: APPS_SCRIPT_URL,
+          app: 'Adarsh Educational Campus - Kalarav 2027',
+          data
+        };
+        const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type:'application/json' })), a = document.createElement('a');
+        a.href = url; a.download = `Kalarav2027_SheetBackup_${new Date().toISOString().slice(0,10)}.json`; a.click(); URL.revokeObjectURL(url);
+        toast('Full Google Sheet JSON backup downloaded!', 'success');
+      } catch (err) { toast('Backup failed: ' + err.message, 'error'); }
+      finally { hideLoading(); }
     }
+
+    async function testSheetUrlConnection() {
+      const testUrl = (document.getElementById('settingsSheetUrl').value || '').trim();
+      if (!testUrl.startsWith('https://')) return toast('Enter a valid https:// Apps Script /exec URL.', 'error');
+      showLoading('Testing Google Sheet connection...');
+      try {
+        const res = await fetch(testUrl, { method:'POST', redirect:'follow', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({ action:'getPublicSettings' }) });
+        const data = await res.json();
+        if (data.ok) toast(`Connected! School: ${data.settings?.schoolName || 'OK'} (${(data.teachers || []).length} teachers)`, 'success');
+        else toast('Unexpected response: ' + (data.error || 'Error'), 'error');
+      } catch (err) { toast('Connection failed: ' + err.message, 'error'); }
+      finally { hideLoading(); }
+    }
+
+    document.getElementById('switchSheetForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const newUrl = (document.getElementById('settingsSheetUrl').value || '').trim();
+      if (!newUrl.startsWith('https://')) return toast('Invalid Web App URL.', 'error');
+      if (!confirm('Switch the app to this Google Sheet Web App URL? You will be signed out to log in to that sheet.')) return;
+      APPS_SCRIPT_URL = newUrl; localStorage.setItem('evt27_gs_url', newUrl);
+      await logout(); toast('Switched Google Sheet! Please sign in.', 'success');
+    });
+    function setAppTheme(theme) {
+      const legacyMap = { ivory: 'glacier', dark: 'obsidian', rose: 'sunset' };
+      const mapped = legacyMap[theme] || theme;
+      const valid = ['glacier', 'obsidian', 'sunset'];
+      const chosen = valid.includes(mapped) ? mapped : 'glacier';
+      document.documentElement.setAttribute('data-theme', chosen);
+      try { localStorage.setItem('evt27_theme', chosen); } catch (_) {}
+      document.querySelectorAll('.theme-dot-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-set-theme') === chosen);
+      });
+    }
+    (function initSavedTheme() {
+      let saved = 'glacier';
+      try { saved = localStorage.getItem('evt27_theme') || 'glacier'; } catch (_) {}
+      setAppTheme(saved);
+    })();
+
+    (function initUiPolish() {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isTouch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+
+      // Scroll progress bar
+      const bar = document.getElementById('scrollProgressBar');
+      if (bar) {
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(() => {
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            bar.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + '%' : '0%';
+            ticking = false;
+          });
+        }, { passive: true });
+      }
+
+      // Click ripple feedback
+      document.addEventListener('click', e => {
+        const btn = e.target.closest('.btn, .auth-mode-btn, .student-tab-btn, .theme-dot-btn');
+        if (!btn || btn.disabled) return;
+        const rect = btn.getBoundingClientRect();
+        const r = document.createElement('span');
+        r.className = 'btn-ripple';
+        r.style.left = (e.clientX - rect.left) + 'px';
+        r.style.top = (e.clientY - rect.top) + 'px';
+        btn.appendChild(r);
+        setTimeout(() => r.remove(), 560);
+      }, { passive: true });
+
+      // Cursor spotlight glow + gentle 3D tilt on desktop hover
+      if (!reduced && !isTouch) {
+        let activeCard = null;
+        document.addEventListener('pointermove', e => {
+          const el = e.target.closest('.stat-card, .digital-pass-card, .campus-hero-banner');
+          if (activeCard && activeCard !== el) {
+            activeCard.style.transform = '';
+            activeCard = null;
+          }
+          if (!el) return;
+          el.classList.add('tilt-surface');
+          activeCard = el;
+          const r = el.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width;
+          const py = (e.clientY - r.top) / r.height;
+          el.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+          el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+          const rx = (0.5 - py) * (el.classList.contains('campus-hero-banner') ? 1.8 : 4.2);
+          const ry = (px - 0.5) * (el.classList.contains('campus-hero-banner') ? 1.8 : 4.2);
+          el.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-3px)`;
+        }, { passive: true });
+        document.addEventListener('pointerleave', () => {
+          if (activeCard) { activeCard.style.transform = ''; activeCard = null; }
+        }, { passive: true });
+      }
+
+      // Ultra-lightweight drifting golden/royal bokeh particles canvas
+      const canvas = document.getElementById('fxCanvas');
+      if (canvas && !reduced && canvas.getContext) {
+        const ctx = canvas.getContext('2d');
+        let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const count = window.innerWidth < 700 ? 18 : 34;
+        const particles = Array.from({ length: count }, () => ({
+          x: Math.random(), y: Math.random(),
+          r: 1.2 + Math.random() * 2.6,
+          vx: (Math.random() - 0.5) * 0.00018,
+          vy: -0.00008 - Math.random() * 0.00018,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.008 + Math.random() * 0.012
+        }));
+        function resize() {
+          w = window.innerWidth; h = window.innerHeight;
+          canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resize();
+        window.addEventListener('resize', resize, { passive: true });
+        let paused = false;
+        document.addEventListener('visibilitychange', () => { paused = document.hidden; });
+        function draw() {
+          if (!paused) {
+            ctx.clearRect(0, 0, w, h);
+            const rgb = getComputedStyle(document.documentElement).getPropertyValue('--fx-rgb').trim() || '198, 146, 44';
+            for (const p of particles) {
+              p.x += p.vx; p.y += p.vy; p.phase += p.speed;
+              if (p.y < -0.03) { p.y = 1.03; p.x = Math.random(); }
+              if (p.x < -0.03) p.x = 1.03;
+              if (p.x > 1.03) p.x = -0.03;
+              const alpha = (0.16 + 0.22 * (0.5 + 0.5 * Math.sin(p.phase))).toFixed(3);
+              ctx.beginPath();
+              ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = `rgba(${rgb}, ${alpha})`;
+              ctx.fill();
+            }
+          }
+          requestAnimationFrame(draw);
+        }
+        requestAnimationFrame(draw);
+      }
+    })();
 
     (async function init() {
       updateLoginUrlStatus();
